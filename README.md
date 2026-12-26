@@ -103,7 +103,7 @@ Entender a receita, os produtos e o comportamento dos clientes de uma loja onlin
 
 # 4. Rede de lojas: dashboard de metas
 
-![Dashboard em Power BI](Projeto%204%20-%20rede%20de%20lojas/dashboard_power_bi.png)
+![Dashboard em Power BI](Projeto%204%20-%20rede%20de%20lojas/dashboard_powerbi.png)
 
 ## Objetivo
 
