@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="projeto3_loja.db" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="942"/><column_width id="4" width="0"/><expanded_item id="0" parent="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="clientes" custom_title="0" dock_id="1" table="4,8:mainclientes"/><dock_state state="000000ff00000000fd00000001000000020000012600000211fc0100000001fb000000160064006f0063006b00420072006f00770073006500310100000000000001260000018900ffffff000001260000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="clientes" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="63"/><column index="2" value="132"/><column index="3" value="117"/><column index="4" value="46"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="SQL 1*">/* Como 11 dos 60 clientes cadastrados nunca fizeram um pedido, sugiro enviar a eles um cupom de primeira compra, para tentar transformar cadastro em venda.
+Como 14% dos pedidos foram cancelados ou devolvidos, o equivalente a R$ 6.421 em produtos, sugiro registrar o motivo de cada caso, para descobrir o que precisa ser corrigido.
+Como os 5 maiores clientes representam 25% da receita, sugiro criar um benefício exclusivo para eles, para reduzir o risco de perder essas vendas.*/
+
+-- 1. Quais Clientes são de SP?-- 
+SELECT nome, cidade FROM clientes
+WHERE estado = &quot;SP&quot;
+ORDER BY nome;
+--Resposta: 25 clientes são de SP--
+
+-- 2. Quantos pedidos em cada status?--
+SELECT status, COUNT(*) AS total
+FROM pedidos
+GROUP BY status
+ORDER BY total DESC;
+--Resposta: Entregue:258, Cancelado:34 e Devolvido:8.--
+
+
+-- 3. Qual é o preço médio por categoria? --
+SELECT categoria, ROUND(AVG(preco), 2) AS preco_medio
+FROM produtos
+GROUP BY categoria
+ORDER BY preco_medio DESC;
+-- Resposta: Eletrônicos preço médio de 116,57, Acessórios preço médio de 114,90, Casa preço médio de 58,23 e Papelaria preço médio de 22,40--
+
+--4. Qual foi a receita total?--
+SELECT ROUND(SUM(i.quantidade * pr.preco), 2) AS receita
+FROM pedidos pe
+JOIN itens i ON i.id_pedido = pe.id_pedido
+JOIN produtos pr ON pr.id_produto = i.id_produto
+HERE pe.status = 'Entregue';
+-- Receita total de R$ 47078,10 --
+
+--5. Qual foi a receita por categoria? --
+SELECT pr.categoria, ROUND(SUM(i.quantidade * pr.preco), 2) AS receita
+FROM pedidos pe
+JOIN itens i ON i.id_pedido = pe.id_pedido
+JOIN produtos pr ON pr.id_produto = i.id_produto
+WHERE pe.status = 'Entregue'
+GROUP BY pr.categoria
+ORDER BY receita DESC;
+--Resposta: 5.  Eletrônicos lidera com R$ 21.642,10. Depois vêm Acessórios (R$ 13.089,00), Casa (R$ 9.947,50) e Papelaria (R$ 2.399,50)--
+
+--6.  Quem são os 5 clientes que mais gastaram?--
+SELECT cl.nome, ROUND(SUM(i.quantidade * pr.preco), 2) AS gasto
+FROM pedidos pe
+JOIN itens i on i.id_pedido = pe.id_pedido
+JOIN produtos pr ON pr.id_produto = i.id_produto
+JOIN clientes cl ON cl.id_cliente = pe.id_cliente
+WHERE pe.status = 'Entregue'
+GROUP BY CL.id_cliente
+ORDER BY gasto DESC
+LIMIT 5;
+--Resposta: 6.  Isabela Esteves (R$ 2.781,40), Fábio Esteves (R$ 2.432,50), Isabela Costa (R$ 2.362,30), Ana Freitas (R$ 2.182,70) e João Barros (R$ 1.878,10).--
+
+
+--7. Quais clientes nunca fizeram um pedido?--
+SELECT cl.nome
+FROM clientes cl
+LEFT JOIN pedidos pe ON pe.id_cliente = cl.id_cliente
+WHERE pe.id_pedido IS NULL
+ORDER BY cl.nome;
+--Resposta: Total de 11 clientes.--
+
+
+--8. Qual mês teve a maior receita?--
+SELECT strftime('%m', pe.data) AS mes, ROUND(SUM(i.quantidade * pr.preco), 2) AS receita
+FROM pedidos pe
+JOIN itens i ON i.id_pedido = pe.id_pedido
+JOIN produtos pr ON pr.id_produto = i.id_produto
+WHERE pe.status = 'Entregue'
+GROUP BY mes
+ORDER BY receita DESC;
+--Resposta: Janeiro, com R$ 5.383,90.--
+
+-- Quais produtos não acima de R$100--
+SELECT produto, preco
+FROM produtos
+WHERE preco &gt; 100
+ORDER BY preco DESC;
+/*Resposta: Mochila 159,90, Fone Bluetooth 149,90 e Teclado 119,90*\</sql><current_tab id="0"/></tab_sql></sqlb_project>
