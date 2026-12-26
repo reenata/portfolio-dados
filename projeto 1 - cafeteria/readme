@@ -18,7 +18,7 @@ A dona da cafeteria queria saber o que vende mais e em quais dias.
 - Cappuccino é o produto que mais fatura (R$ 1.551).
 - Sábado é o dia mais forte (R$ 2.188), e segunda, o mais fraco (R$ 851).
 
-![Dashboard da cafeteria](projeto%201%20-%20cafeteria/cafeteria.png)
+![Dashboard da cafeteria](cafeteria.png)
 
 ## Recomendação
 
@@ -26,5 +26,5 @@ Testar às segundas um combo de café expresso com pão de queijo, para atrair m
 
 ## Arquivo
 
-[Baixar a planilha](projeto%201%20-%20cafeteria/projeto1_cafeteria.xlsx)
+[Baixar a planilha](projeto1_cafeteria.xlsx)
 
