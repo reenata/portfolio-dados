@@ -1,4 +1,4 @@
-# portfolio-dados
+# Portfolio de Análise de dados
 # Renata Soares Ferreira | Análise de Dados
 
 Projetos de estudo feitos com dados fictícios.
