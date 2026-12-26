@@ -4,7 +4,7 @@ Projetos de estudo feitos com dados fictícios. Estão na ordem em que foram fei
 
 **Ferramentas:** Excel, SQL e Power BI (DAX)
 
-**Contato:** [LinkedIn]([https://www.linkedin.com/in/seu-usuario](https://www.linkedin.com/in/renata-soares-ferreira/))
+**Contato:** [LinkedIn](https://www.linkedin.com/in/renata-soares-ferreira/)
 
 | Projeto | Ferramenta | Principal descoberta |
 | --- | --- | --- |
