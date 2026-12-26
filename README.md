@@ -1,6 +1,6 @@
 # Renata Soares Ferreira | Análise de Dados
 
-Projetos de estudo feitos com dados fictícios.
+Projetos de estudo feitos com dados fictícios. Estão na ordem em que foram feitos e mantive as primeiras versões, para mostrar a minha evolução.
 
 **Ferramentas:** Excel, SQL e Power BI (DAX)
 
