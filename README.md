@@ -1,56 +1,52 @@
-# Portfolio de Análise de dados
 # Renata Soares Ferreira | Análise de Dados
 
 Projetos de estudo feitos com dados fictícios.
 
-**Ferramentas:** Excel, SQL e Power BI
+**Ferramentas:** Excel e SQL
 
-# 1. Cafeteria Pingado Legal: Vendas de uma cafeteria
+| Projeto | Ferramenta | Principal descoberta |
+| --- | --- | --- |
+| 1. Cafeteria Pingado Legal | Excel | Sábado é o dia que mais fatura, e segunda é o mais fraco |
+| 2. Academia Peso Pesado | Excel | 61% dos alunos de baixa frequência cancelaram |
+| 3. Loja online | SQL | 14% dos pedidos foram cancelados ou devolvidos |
 
-Sábado é o dia que mais fatura (R$ 2.188), e segunda é o mais fraco (R$ 851). Sugeri testar promoções e combos nos dias de baixa procura.
+# 1. Cafeteria Pingado Legal: análise de vendas
 
 ![Dashboard da cafeteria](projeto%201%20-%20cafeteria/cafeteria.png)
 
+## Objetivo
 
-Projeto de estudo com dados fictícios, feito no Excel.
+Descobrir quais produtos e dias da semana trazem mais receita e sugerir uma ação para a empresa.
 
-## Problema
-
-A dona da cafeteria queria saber o que vende mais e em quais dias.
-
-## Etapas
+## O que fiz
 
 1. Removi 18 registros repetidos: de 559 linhas para 541 vendas.
 2. Padronizei os nomes dos produtos com ARRUMAR e PRI.MAIÚSCULA.
 3. Calculei a receita e analisei com tabelas dinâmicas.
+4. Apresentei o resultado em um dashboard.
 
 ## Resultados
 
-- Receita de R$ 7.958,00 em 3 meses, com média de R$ 14,71 por venda.
-- Cappuccino é o produto que mais fatura (R$ 1.551).
-- Sábado é o dia mais forte (R$ 2.188), e segunda, o mais fraco (R$ 851).
+- **Receita:** R$ 7.958,00 em 3 meses, com média de R$ 14,71 por venda.
+- **Produto que mais fatura:** cappuccino (R$ 1.551).
+- **Dia mais forte:** sábado (R$ 2.188).
+- **Dia mais fraco:** segunda-feira (R$ 851).
 
 ## Recomendação
 
-Em dias que tem baixa procura a empresa possa fazer promoções de produtos ou opção de combos (ex: na compra de 3 pague 2 em opções como pão de queijo ou coxinha; um brownie com suco de laranja por R$ XX,xx visto que ambos tem baixa procura.)
+Como segunda-feira é o dia de menor faturamento, testar nesse dia um combo de brownie com suco de laranja, os dois produtos menos vendidos, por R$ 20 (R$ 23 separados).
 
 [Baixar a planilha](projeto%201%20-%20cafeteria/projeto1_cafeteria.xlsx)
 
-
-
 # 2. Academia Peso Pesado: análise de cancelamentos
 
-61% dos alunos com até 4 visitas por mês cancelaram, contra 13% dos que vão 9 vezes ou mais. Projeto de estudo com dados fictícios, feito no Excel, sugeri entrar em contato com os alunos de baixa frequência.
-
 ![Dashboard da academia](projeto%202%20academia/academia.png)
-
-Projeto de estudo com dados fictícios, feito no Excel.
 
 ## Objetivo
 
 Descobrir qual perfil de aluno cancela mais e sugerir uma ação para reduzir essas saídas.
 
-## O que fiz:
+## O que fiz
 
 1. Usei PROCV para trazer o preço de cada plano.
 2. Usei a função SE para separar os 400 alunos por frequência.
@@ -75,6 +71,31 @@ Os dados mostram uma associação entre baixa frequência e cancelamento, mas n�
 
 Entrar em contato com os alunos que vão até 4 vezes por mês e convidá-los para eventos e benefícios exclusivos, para incentivar a volta aos treinos.
 
-## Arquivo
-
 [Baixar a planilha](projeto%202%20academia/projeto2_academia.xlsx)
+
+# 3. Loja online: análise de vendas com SQL
+
+## Objetivo
+
+Entender a receita, os produtos e o comportamento dos clientes de uma loja online em 2025.
+
+## O que fiz
+
+1. Consultei um banco com quatro tabelas: clientes, produtos, pedidos e itens.
+2. Escrevi 8 consultas com filtros, agrupamentos e junção de tabelas (JOIN e LEFT JOIN).
+3. Registrei a resposta de cada pergunta junto do código.
+
+## Resultados
+
+- **Receita dos pedidos entregues:** R$ 47.078,10.
+- **Categoria que mais fatura:** Eletrônicos, com 46% da receita.
+- **Pedidos cancelados ou devolvidos:** 42 de 300 (14%).
+- **Clientes que nunca compraram:** 11 de 60.
+
+## Recomendações
+
+1. Registrar o motivo de cada cancelamento e devolução, para descobrir o que precisa ser corrigido.
+2. Enviar um cupom de primeira compra aos clientes que nunca fizeram um pedido.
+3. Criar um benefício exclusivo para os 5 maiores clientes, que representam 25% da receita.
+
+[Ver as consultas](projeto%203%20-%20Loja%20online/consultas.sql) | [Baixar o banco de dados](projeto%203%20-%20Loja%20online/projeto3_loja.db)
