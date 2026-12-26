@@ -2,13 +2,14 @@
 
 Projetos de estudo feitos com dados fictícios.
 
-**Ferramentas:** Excel e SQL
+**Ferramentas:** Excel, SQL e Power BI (DAX)
 
 | Projeto | Ferramenta | Principal descoberta |
 | --- | --- | --- |
 | 1. Cafeteria Pingado Legal | Excel | Sábado é o dia que mais fatura, e segunda é o mais fraco |
 | 2. Academia Peso Pesado | Excel | 61% dos alunos de baixa frequência cancelaram |
 | 3. Loja online | SQL | 14% dos pedidos foram cancelados ou devolvidos |
+| 4. Rede de lojas | Excel e Power BI | A rede atingiu 99,4% da meta, e a loja Norte foi o que mais pesou |
 
 # 1. Cafeteria Pingado Legal: análise de vendas
 
@@ -99,3 +100,36 @@ Entender a receita, os produtos e o comportamento dos clientes de uma loja onlin
 3. Criar um benefício exclusivo para os 5 maiores clientes, que representam 25% da receita.
 
 [Ver as consultas](projeto%203%20-%20Loja%20online/consultas.sql) | [Baixar o banco de dados](projeto%203%20-%20Loja%20online/projeto3_loja.db)
+
+# 4. Rede de lojas: dashboard de metas
+
+![Dashboard em Power BI](Projeto%204%20-%20rede%20de%20lojas/dashboard_power_bi.png)
+
+## Objetivo
+
+Mostrar em uma única tela quais das cinco lojas bateram a meta de 2025.
+
+## O que fiz
+
+1. Somei o faturamento e a meta de cada loja com SOMASES, no Excel.
+2. Calculei o atingimento da rede com os totais, e não com a média das lojas.
+3. Refiz o dashboard no Power BI, com relacionamento entre tabelas, medidas em DAX e cores automáticas de acordo com a meta.
+4. Testei o filtro por loja e corrigi um erro: ele mudava as vendas, mas não a meta.
+
+## Resultados
+
+- **Rede:** 99,4% da meta (R$ 2.943.214 de R$ 2.960.000).
+- **Bateram a meta:** Shopping (105,0%) e Sul (102,8%).
+- **Maior ponto de atenção:** Norte, com 86,3% e abaixo da meta nos 12 meses.
+- **Mês mais forte:** dezembro, com R$ 362 mil.
+- **Categoria principal:** Roupas, com 45% do faturamento.
+
+## Recomendação
+
+Comparar a loja Norte com as demais (movimento, equipe e estoque) e revisar se a meta está adequada, antes de definir as próximas metas.
+
+## Versão em Excel
+
+![Dashboard em Excel](Projeto%204%20-%20rede%20de%20lojas/dashboard.png)
+
+[Baixar o arquivo do Power BI](Projeto%204%20-%20rede%20de%20lojas/rede%20de%20lojas.pbix) | [Baixar a planilha](Projeto%204%20-%20rede%20de%20lojas/projeto4_rede_lojas.xlsx)
