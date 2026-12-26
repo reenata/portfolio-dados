@@ -38,7 +38,7 @@ Em dias que tem baixa procura a empresa possa fazer promoções de produtos ou o
 
 
 
-# 2. Academia Peso Pesado:  Academia Peso Pesado: análise de cancelamentos
+# 2. Academia Peso Pesado: análise de cancelamentos
 
 61% dos alunos com até 4 visitas por mês cancelaram, contra 13% dos que vão 9 vezes ou mais. Projeto de estudo com dados fictícios, feito no Excel, sugeri entrar em contato com os alunos de baixa frequência.
 
