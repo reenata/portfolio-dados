@@ -1,0 +1,1501 @@
+id_consulta,id_paciente,id_medico,data_consulta,periodo,lembrete,status,dias_espera,faixa_espera
+1,135,3,2025-01-02,Tarde,Sim,Realizada,52,3. Mais de 21 dias
+2,9,6,2025-01-02,Manhã,Não,Realizada,14,2. De 8 a 21 dias
+3,20,2,2025-01-02,Tarde,Sim,Realizada,11,2. De 8 a 21 dias
+4,132,5,2025-01-02,Manhã,Sim,Realizada,20,2. De 8 a 21 dias
+5,142,1,2025-01-02,Manhã,Não,Realizada,13,2. De 8 a 21 dias
+6,60,1,2025-01-03,Tarde,Sim,Realizada,3,1. Até 7 dias
+7,69,5,2025-01-03,Manhã,Não,Realizada,45,3. Mais de 21 dias
+8,126,4,2025-01-03,Manhã,Sim,Realizada,31,3. Mais de 21 dias
+9,63,1,2025-01-06,Tarde,Não,Realizada,3,1. Até 7 dias
+10,92,2,2025-01-06,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+11,12,6,2025-01-06,Manhã,Não,Realizada,13,2. De 8 a 21 dias
+12,138,1,2025-01-06,Tarde,Sim,Falta,3,1. Até 7 dias
+13,87,3,2025-01-07,Tarde,Sim,Realizada,23,3. Mais de 21 dias
+14,57,1,2025-01-07,Tarde,Não,Realizada,1,1. Até 7 dias
+15,125,2,2025-01-07,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+16,118,2,2025-01-08,Tarde,Sim,Realizada,5,1. Até 7 dias
+17,57,6,2025-01-08,Tarde,Não,Realizada,4,1. Até 7 dias
+18,130,1,2025-01-09,Manhã,Não,Realizada,59,3. Mais de 21 dias
+19,14,4,2025-01-09,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+20,87,3,2025-01-09,Tarde,Sim,Realizada,1,1. Até 7 dias
+21,47,3,2025-01-09,Tarde,Não,Cancelada,18,2. De 8 a 21 dias
+22,53,5,2025-01-09,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+23,116,3,2025-01-09,Tarde,Não,Realizada,20,2. De 8 a 21 dias
+24,82,1,2025-01-09,Tarde,Não,Realizada,6,1. Até 7 dias
+25,64,5,2025-01-09,Tarde,Não,Realizada,1,1. Até 7 dias
+26,146,5,2025-01-09,Tarde,Sim,Realizada,26,3. Mais de 21 dias
+27,96,6,2025-01-10,Tarde,Não,Falta,3,1. Até 7 dias
+28,99,6,2025-01-10,Tarde,Não,Realizada,6,1. Até 7 dias
+29,14,6,2025-01-10,Manhã,Não,Realizada,12,2. De 8 a 21 dias
+30,76,3,2025-01-10,Manhã,Sim,Cancelada,15,2. De 8 a 21 dias
+31,56,3,2025-01-10,Tarde,Não,Realizada,13,2. De 8 a 21 dias
+32,42,1,2025-01-10,Tarde,Sim,Realizada,4,1. Até 7 dias
+33,91,2,2025-01-13,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+34,66,3,2025-01-13,Tarde,Sim,Realizada,7,1. Até 7 dias
+35,99,2,2025-01-13,Manhã,Não,Realizada,12,2. De 8 a 21 dias
+36,69,6,2025-01-13,Manhã,Sim,Realizada,5,1. Até 7 dias
+37,113,4,2025-01-13,Tarde,Não,Realizada,26,3. Mais de 21 dias
+38,135,1,2025-01-14,Manhã,Não,Realizada,35,3. Mais de 21 dias
+39,55,4,2025-01-14,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+40,20,4,2025-01-14,Tarde,Não,Realizada,3,1. Até 7 dias
+41,143,3,2025-01-14,Manhã,Sim,Realizada,1,1. Até 7 dias
+42,135,1,2025-01-15,Tarde,Sim,Realizada,6,1. Até 7 dias
+43,100,5,2025-01-15,Tarde,Não,Realizada,7,1. Até 7 dias
+44,118,6,2025-01-16,Tarde,Sim,Falta,19,2. De 8 a 21 dias
+45,48,3,2025-01-16,Tarde,Sim,Realizada,3,1. Até 7 dias
+46,120,3,2025-01-16,Tarde,Não,Falta,35,3. Mais de 21 dias
+47,52,5,2025-01-16,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+48,23,2,2025-01-16,Manhã,Não,Realizada,51,3. Mais de 21 dias
+49,122,3,2025-01-17,Tarde,Sim,Realizada,48,3. Mais de 21 dias
+50,40,5,2025-01-17,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+51,117,5,2025-01-17,Manhã,Não,Realizada,3,1. Até 7 dias
+52,7,3,2025-01-17,Tarde,Sim,Realizada,5,1. Até 7 dias
+53,152,2,2025-01-20,Manhã,Sim,Realizada,1,1. Até 7 dias
+54,142,2,2025-01-20,Tarde,Sim,Realizada,7,1. Até 7 dias
+55,92,1,2025-01-20,Manhã,Não,Falta,1,1. Até 7 dias
+56,65,2,2025-01-20,Manhã,Não,Realizada,36,3. Mais de 21 dias
+57,54,1,2025-01-20,Manhã,Sim,Falta,20,2. De 8 a 21 dias
+58,118,4,2025-01-21,Tarde,Sim,Realizada,4,1. Até 7 dias
+59,142,1,2025-01-21,Manhã,Não,Falta,50,3. Mais de 21 dias
+60,65,1,2025-01-21,Manhã,Sim,Realizada,40,3. Mais de 21 dias
+61,42,2,2025-01-21,Manhã,Não,Realizada,3,1. Até 7 dias
+62,147,2,2025-01-21,Manhã,Não,Falta,47,3. Mais de 21 dias
+63,51,6,2025-01-21,Manhã,Sim,Realizada,6,1. Até 7 dias
+64,98,2,2025-01-22,Manhã,Não,Falta,7,1. Até 7 dias
+65,56,3,2025-01-22,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+66,63,2,2025-01-22,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+67,19,1,2025-01-22,Manhã,Sim,Realizada,51,3. Mais de 21 dias
+68,41,5,2025-01-22,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+69,49,5,2025-01-23,Manhã,Não,Falta,2,1. Até 7 dias
+70,52,1,2025-01-23,Tarde,Não,Falta,11,2. De 8 a 21 dias
+71,76,4,2025-01-23,Manhã,Sim,Realizada,56,3. Mais de 21 dias
+72,109,1,2025-01-23,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+73,149,1,2025-01-23,Tarde,Sim,Realizada,49,3. Mais de 21 dias
+74,89,6,2025-01-23,Tarde,Não,Realizada,1,1. Até 7 dias
+75,143,1,2025-01-24,Manhã,Não,Realizada,4,1. Até 7 dias
+76,20,2,2025-01-24,Tarde,Não,Falta,60,3. Mais de 21 dias
+77,69,4,2025-01-24,Tarde,Não,Realizada,55,3. Mais de 21 dias
+78,110,4,2025-01-24,Tarde,Sim,Falta,26,3. Mais de 21 dias
+79,154,5,2025-01-27,Tarde,Sim,Realizada,23,3. Mais de 21 dias
+80,112,1,2025-01-27,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+81,1,1,2025-01-27,Manhã,Não,Falta,14,2. De 8 a 21 dias
+82,60,3,2025-01-27,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+83,85,4,2025-01-27,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+84,75,1,2025-01-28,Tarde,Não,Falta,6,1. Até 7 dias
+85,65,1,2025-01-28,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+86,23,2,2025-01-28,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+87,41,2,2025-01-28,Tarde,Sim,Realizada,23,3. Mais de 21 dias
+88,69,5,2025-01-28,Manhã,Sim,Realizada,1,1. Até 7 dias
+89,5,6,2025-01-28,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+90,142,6,2025-01-28,Tarde,Sim,Realizada,9,2. De 8 a 21 dias
+91,13,3,2025-01-28,Manhã,Sim,Realizada,3,1. Até 7 dias
+92,132,4,2025-01-29,Manhã,Sim,Realizada,51,3. Mais de 21 dias
+93,36,1,2025-01-29,Manhã,Sim,Realizada,7,1. Até 7 dias
+94,30,1,2025-01-29,Tarde,Sim,Realizada,22,3. Mais de 21 dias
+95,27,2,2025-01-29,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+96,92,3,2025-01-30,Manhã,Não,Realizada,13,2. De 8 a 21 dias
+97,60,5,2025-01-30,Manhã,Não,Realizada,50,3. Mais de 21 dias
+98,7,1,2025-01-30,Manhã,Não,Falta,12,2. De 8 a 21 dias
+99,70,5,2025-01-30,Tarde,Não,Realizada,8,2. De 8 a 21 dias
+100,112,4,2025-01-30,Tarde,Sim,Realizada,33,3. Mais de 21 dias
+101,29,4,2025-01-30,Tarde,Sim,Realizada,11,2. De 8 a 21 dias
+102,73,1,2025-01-30,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+103,113,2,2025-01-30,Tarde,Sim,Realizada,60,3. Mais de 21 dias
+104,80,1,2025-01-31,Manhã,Sim,Realizada,10,2. De 8 a 21 dias
+105,108,4,2025-01-31,Tarde,Sim,Falta,17,2. De 8 a 21 dias
+106,103,1,2025-01-31,Tarde,Sim,Realizada,28,3. Mais de 21 dias
+107,4,5,2025-01-31,Tarde,Sim,Realizada,3,1. Até 7 dias
+108,4,1,2025-01-31,Tarde,Sim,Realizada,11,2. De 8 a 21 dias
+109,73,3,2025-01-31,Tarde,Não,Realizada,35,3. Mais de 21 dias
+110,11,4,2025-01-31,Manhã,Sim,Cancelada,5,1. Até 7 dias
+111,143,5,2025-02-03,Tarde,Sim,Cancelada,33,3. Mais de 21 dias
+112,33,1,2025-02-03,Manhã,Não,Realizada,13,2. De 8 a 21 dias
+113,17,2,2025-02-03,Tarde,Sim,Realizada,1,1. Até 7 dias
+114,14,2,2025-02-03,Tarde,Não,Falta,3,1. Até 7 dias
+115,134,3,2025-02-03,Tarde,Sim,Realizada,3,1. Até 7 dias
+116,97,4,2025-02-03,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+117,70,4,2025-02-03,Manhã,Não,Realizada,5,1. Até 7 dias
+118,149,1,2025-02-04,Manhã,Sim,Falta,8,2. De 8 a 21 dias
+119,141,1,2025-02-04,Manhã,Não,Realizada,10,2. De 8 a 21 dias
+120,57,3,2025-02-04,Manhã,Sim,Falta,9,2. De 8 a 21 dias
+121,93,2,2025-02-04,Manhã,Não,Realizada,11,2. De 8 a 21 dias
+122,86,2,2025-02-04,Manhã,Não,Falta,30,3. Mais de 21 dias
+123,143,1,2025-02-04,Manhã,Não,Realizada,6,1. Até 7 dias
+124,142,5,2025-02-04,Manhã,Sim,Realizada,3,1. Até 7 dias
+125,92,6,2025-02-05,Manhã,Sim,Realizada,38,3. Mais de 21 dias
+126,70,2,2025-02-05,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+127,136,5,2025-02-05,Manhã,Sim,Falta,50,3. Mais de 21 dias
+128,159,5,2025-02-05,Manhã,Sim,Realizada,19,2. De 8 a 21 dias
+129,16,3,2025-02-06,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+130,28,4,2025-02-06,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+131,56,5,2025-02-06,Manhã,Não,Realizada,25,3. Mais de 21 dias
+132,75,4,2025-02-06,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+133,62,1,2025-02-06,Manhã,Sim,Realizada,5,1. Até 7 dias
+134,105,4,2025-02-06,Manhã,Não,Realizada,6,1. Até 7 dias
+135,53,5,2025-02-06,Tarde,Sim,Realizada,21,2. De 8 a 21 dias
+136,58,2,2025-02-06,Manhã,Não,Falta,19,2. De 8 a 21 dias
+137,45,1,2025-02-07,Tarde,Sim,Cancelada,7,1. Até 7 dias
+138,6,6,2025-02-07,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+139,76,5,2025-02-07,Manhã,Sim,Falta,47,3. Mais de 21 dias
+140,146,1,2025-02-07,Manhã,Não,Realizada,35,3. Mais de 21 dias
+141,159,1,2025-02-07,Manhã,Não,Realizada,27,3. Mais de 21 dias
+142,78,5,2025-02-07,Manhã,Não,Realizada,14,2. De 8 a 21 dias
+143,92,5,2025-02-07,Manhã,Não,Cancelada,42,3. Mais de 21 dias
+144,146,5,2025-02-10,Tarde,Não,Realizada,5,1. Até 7 dias
+145,153,2,2025-02-10,Manhã,Sim,Realizada,4,1. Até 7 dias
+146,76,2,2025-02-11,Manhã,Sim,Realizada,5,1. Até 7 dias
+147,35,6,2025-02-11,Manhã,Não,Falta,58,3. Mais de 21 dias
+148,146,5,2025-02-11,Tarde,Sim,Realizada,4,1. Até 7 dias
+149,40,6,2025-02-11,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+150,132,4,2025-02-11,Tarde,Sim,Realizada,4,1. Até 7 dias
+151,64,4,2025-02-11,Tarde,Não,Falta,38,3. Mais de 21 dias
+152,80,1,2025-02-11,Manhã,Não,Realizada,9,2. De 8 a 21 dias
+153,54,2,2025-02-11,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+154,106,2,2025-02-12,Manhã,Sim,Falta,10,2. De 8 a 21 dias
+155,134,2,2025-02-12,Manhã,Não,Cancelada,12,2. De 8 a 21 dias
+156,38,5,2025-02-12,Tarde,Sim,Realizada,3,1. Até 7 dias
+157,34,3,2025-02-12,Tarde,Não,Falta,48,3. Mais de 21 dias
+158,111,3,2025-02-12,Tarde,Não,Realizada,7,1. Até 7 dias
+159,13,1,2025-02-12,Manhã,Sim,Realizada,1,1. Até 7 dias
+160,84,1,2025-02-12,Manhã,Sim,Cancelada,2,1. Até 7 dias
+161,150,5,2025-02-12,Tarde,Sim,Realizada,2,1. Até 7 dias
+162,128,3,2025-02-13,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+163,84,1,2025-02-13,Tarde,Sim,Realizada,3,1. Até 7 dias
+164,27,2,2025-02-13,Tarde,Sim,Realizada,2,1. Até 7 dias
+165,110,2,2025-02-13,Manhã,Não,Realizada,5,1. Até 7 dias
+166,138,4,2025-02-13,Tarde,Sim,Realizada,20,2. De 8 a 21 dias
+167,52,1,2025-02-13,Tarde,Sim,Realizada,5,1. Até 7 dias
+168,98,5,2025-02-13,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+169,133,2,2025-02-14,Tarde,Não,Realizada,4,1. Até 7 dias
+170,6,2,2025-02-14,Tarde,Não,Realizada,7,1. Até 7 dias
+171,71,2,2025-02-14,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+172,78,5,2025-02-14,Manhã,Não,Falta,4,1. Até 7 dias
+173,83,1,2025-02-17,Tarde,Sim,Realizada,16,2. De 8 a 21 dias
+174,137,1,2025-02-17,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+175,32,1,2025-02-17,Manhã,Sim,Cancelada,17,2. De 8 a 21 dias
+176,57,5,2025-02-17,Manhã,Não,Realizada,49,3. Mais de 21 dias
+177,75,4,2025-02-17,Manhã,Não,Falta,5,1. Até 7 dias
+178,68,3,2025-02-18,Manhã,Não,Falta,24,3. Mais de 21 dias
+179,116,1,2025-02-18,Manhã,Sim,Cancelada,3,1. Até 7 dias
+180,70,6,2025-02-18,Tarde,Não,Realizada,37,3. Mais de 21 dias
+181,143,3,2025-02-18,Manhã,Sim,Cancelada,1,1. Até 7 dias
+182,147,4,2025-02-18,Tarde,Sim,Cancelada,10,2. De 8 a 21 dias
+183,122,4,2025-02-18,Tarde,Sim,Realizada,3,1. Até 7 dias
+184,127,6,2025-02-18,Manhã,Sim,Realizada,4,1. Até 7 dias
+185,72,1,2025-02-18,Tarde,Sim,Realizada,7,1. Até 7 dias
+186,14,5,2025-02-19,Manhã,Sim,Realizada,38,3. Mais de 21 dias
+187,99,3,2025-02-19,Tarde,Sim,Falta,46,3. Mais de 21 dias
+188,17,1,2025-02-19,Manhã,Não,Realizada,3,1. Até 7 dias
+189,129,6,2025-02-19,Manhã,Sim,Falta,31,3. Mais de 21 dias
+190,107,3,2025-02-19,Manhã,Não,Falta,5,1. Até 7 dias
+191,30,5,2025-02-19,Manhã,Não,Realizada,6,1. Até 7 dias
+192,16,3,2025-02-19,Manhã,Não,Realizada,6,1. Até 7 dias
+193,73,5,2025-02-19,Tarde,Sim,Falta,1,1. Até 7 dias
+194,84,5,2025-02-19,Tarde,Não,Realizada,1,1. Até 7 dias
+195,152,1,2025-02-20,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+196,36,1,2025-02-20,Manhã,Sim,Realizada,3,1. Até 7 dias
+197,77,1,2025-02-21,Manhã,Não,Cancelada,50,3. Mais de 21 dias
+198,62,4,2025-02-21,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+199,100,4,2025-02-21,Manhã,Não,Realizada,27,3. Mais de 21 dias
+200,69,1,2025-02-21,Tarde,Não,Realizada,4,1. Até 7 dias
+201,102,4,2025-02-21,Manhã,Não,Realizada,18,2. De 8 a 21 dias
+202,23,4,2025-02-21,Tarde,Não,Cancelada,19,2. De 8 a 21 dias
+203,116,3,2025-02-24,Manhã,Sim,Realizada,1,1. Até 7 dias
+204,11,5,2025-02-24,Tarde,Sim,Cancelada,18,2. De 8 a 21 dias
+205,143,3,2025-02-24,Manhã,Sim,Realizada,26,3. Mais de 21 dias
+206,80,3,2025-02-24,Manhã,Sim,Realizada,3,1. Até 7 dias
+207,92,2,2025-02-24,Manhã,Não,Falta,37,3. Mais de 21 dias
+208,132,6,2025-02-24,Tarde,Não,Cancelada,37,3. Mais de 21 dias
+209,38,5,2025-02-24,Tarde,Não,Realizada,5,1. Até 7 dias
+210,140,1,2025-02-25,Manhã,Não,Realizada,12,2. De 8 a 21 dias
+211,11,1,2025-02-25,Manhã,Sim,Realizada,7,1. Até 7 dias
+212,140,4,2025-02-25,Tarde,Não,Realizada,5,1. Até 7 dias
+213,8,1,2025-02-26,Manhã,Sim,Falta,60,3. Mais de 21 dias
+214,36,3,2025-02-26,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+215,101,3,2025-02-26,Tarde,Não,Falta,12,2. De 8 a 21 dias
+216,22,5,2025-02-26,Tarde,Não,Falta,8,2. De 8 a 21 dias
+217,59,2,2025-02-27,Manhã,Não,Realizada,30,3. Mais de 21 dias
+218,87,3,2025-02-27,Manhã,Sim,Falta,48,3. Mais de 21 dias
+219,94,4,2025-02-27,Manhã,Sim,Realizada,2,1. Até 7 dias
+220,7,3,2025-02-27,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+221,123,1,2025-02-27,Manhã,Sim,Realizada,38,3. Mais de 21 dias
+222,151,4,2025-02-27,Tarde,Sim,Cancelada,4,1. Até 7 dias
+223,44,1,2025-02-27,Manhã,Não,Realizada,5,1. Até 7 dias
+224,150,1,2025-02-28,Tarde,Sim,Realizada,1,1. Até 7 dias
+225,150,1,2025-02-28,Manhã,Não,Realizada,7,1. Até 7 dias
+226,62,1,2025-02-28,Manhã,Não,Realizada,20,2. De 8 a 21 dias
+227,90,2,2025-02-28,Manhã,Não,Realizada,7,1. Até 7 dias
+228,132,6,2025-02-28,Tarde,Sim,Realizada,23,3. Mais de 21 dias
+229,142,1,2025-02-28,Manhã,Sim,Realizada,3,1. Até 7 dias
+230,68,5,2025-03-03,Manhã,Não,Realizada,7,1. Até 7 dias
+231,65,2,2025-03-03,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+232,59,1,2025-03-03,Tarde,Não,Realizada,2,1. Até 7 dias
+233,58,2,2025-03-03,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+234,72,2,2025-03-03,Tarde,Sim,Falta,43,3. Mais de 21 dias
+235,134,5,2025-03-04,Manhã,Sim,Falta,3,1. Até 7 dias
+236,56,1,2025-03-04,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+237,25,2,2025-03-04,Manhã,Sim,Realizada,35,3. Mais de 21 dias
+238,24,2,2025-03-04,Tarde,Sim,Realizada,7,1. Até 7 dias
+239,56,2,2025-03-04,Manhã,Não,Realizada,2,1. Até 7 dias
+240,56,3,2025-03-04,Manhã,Não,Realizada,6,1. Até 7 dias
+241,66,2,2025-03-04,Tarde,Sim,Falta,20,2. De 8 a 21 dias
+242,21,5,2025-03-04,Tarde,Não,Realizada,3,1. Até 7 dias
+243,78,1,2025-03-04,Manhã,Não,Realizada,3,1. Até 7 dias
+244,125,2,2025-03-04,Manhã,Sim,Realizada,7,1. Até 7 dias
+245,126,2,2025-03-04,Manhã,Não,Falta,28,3. Mais de 21 dias
+246,124,4,2025-03-04,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+247,117,4,2025-03-05,Manhã,Não,Realizada,17,2. De 8 a 21 dias
+248,17,3,2025-03-05,Manhã,Não,Realizada,21,2. De 8 a 21 dias
+249,82,4,2025-03-05,Tarde,Sim,Realizada,23,3. Mais de 21 dias
+250,102,2,2025-03-05,Manhã,Sim,Realizada,20,2. De 8 a 21 dias
+251,110,5,2025-03-05,Manhã,Sim,Falta,45,3. Mais de 21 dias
+252,59,6,2025-03-06,Manhã,Não,Realizada,2,1. Até 7 dias
+253,85,5,2025-03-06,Tarde,Sim,Falta,4,1. Até 7 dias
+254,79,5,2025-03-06,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+255,46,2,2025-03-06,Manhã,Não,Cancelada,12,2. De 8 a 21 dias
+256,97,1,2025-03-06,Manhã,Sim,Realizada,2,1. Até 7 dias
+257,122,1,2025-03-07,Manhã,Não,Falta,9,2. De 8 a 21 dias
+258,75,4,2025-03-07,Tarde,Sim,Falta,56,3. Mais de 21 dias
+259,29,2,2025-03-07,Tarde,Sim,Realizada,54,3. Mais de 21 dias
+260,150,5,2025-03-07,Tarde,Sim,Falta,4,1. Até 7 dias
+261,57,1,2025-03-07,Tarde,Sim,Realizada,35,3. Mais de 21 dias
+262,23,4,2025-03-10,Tarde,Não,Realizada,22,3. Mais de 21 dias
+263,2,2,2025-03-10,Tarde,Sim,Realizada,29,3. Mais de 21 dias
+264,124,5,2025-03-10,Manhã,Não,Realizada,2,1. Até 7 dias
+265,70,2,2025-03-10,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+266,123,6,2025-03-10,Tarde,Sim,Cancelada,7,1. Até 7 dias
+267,134,2,2025-03-10,Manhã,Não,Realizada,3,1. Até 7 dias
+268,31,6,2025-03-11,Tarde,Sim,Realizada,59,3. Mais de 21 dias
+269,44,2,2025-03-11,Tarde,Sim,Realizada,28,3. Mais de 21 dias
+270,23,4,2025-03-11,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+271,4,4,2025-03-11,Tarde,Não,Cancelada,39,3. Mais de 21 dias
+272,146,2,2025-03-11,Tarde,Sim,Realizada,52,3. Mais de 21 dias
+273,38,1,2025-03-11,Tarde,Não,Realizada,3,1. Até 7 dias
+274,118,6,2025-03-11,Manhã,Sim,Realizada,41,3. Mais de 21 dias
+275,38,1,2025-03-11,Manhã,Não,Realizada,3,1. Até 7 dias
+276,125,1,2025-03-12,Manhã,Não,Falta,6,1. Até 7 dias
+277,157,6,2025-03-12,Manhã,Sim,Realizada,4,1. Até 7 dias
+278,124,1,2025-03-12,Tarde,Sim,Falta,13,2. De 8 a 21 dias
+279,104,5,2025-03-12,Manhã,Não,Realizada,19,2. De 8 a 21 dias
+280,94,5,2025-03-13,Manhã,Sim,Realizada,54,3. Mais de 21 dias
+281,49,5,2025-03-13,Manhã,Não,Realizada,17,2. De 8 a 21 dias
+282,29,6,2025-03-13,Manhã,Sim,Realizada,5,1. Até 7 dias
+283,141,3,2025-03-13,Manhã,Não,Realizada,2,1. Até 7 dias
+284,88,1,2025-03-14,Tarde,Não,Realizada,42,3. Mais de 21 dias
+285,56,2,2025-03-14,Tarde,Sim,Realizada,7,1. Até 7 dias
+286,106,4,2025-03-14,Tarde,Não,Realizada,8,2. De 8 a 21 dias
+287,99,5,2025-03-14,Manhã,Sim,Realizada,7,1. Até 7 dias
+288,62,1,2025-03-14,Manhã,Sim,Falta,28,3. Mais de 21 dias
+289,141,2,2025-03-14,Manhã,Sim,Realizada,50,3. Mais de 21 dias
+290,87,6,2025-03-14,Tarde,Não,Realizada,33,3. Mais de 21 dias
+291,102,1,2025-03-14,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+292,31,1,2025-03-14,Manhã,Sim,Cancelada,48,3. Mais de 21 dias
+293,47,1,2025-03-14,Manhã,Não,Realizada,18,2. De 8 a 21 dias
+294,41,2,2025-03-17,Tarde,Sim,Realizada,5,1. Até 7 dias
+295,7,2,2025-03-17,Tarde,Não,Falta,6,1. Até 7 dias
+296,1,1,2025-03-17,Tarde,Sim,Realizada,4,1. Até 7 dias
+297,107,1,2025-03-17,Manhã,Sim,Cancelada,3,1. Até 7 dias
+298,120,5,2025-03-17,Manhã,Não,Realizada,5,1. Até 7 dias
+299,87,3,2025-03-17,Tarde,Sim,Realizada,3,1. Até 7 dias
+300,19,3,2025-03-17,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+301,29,1,2025-03-17,Tarde,Sim,Realizada,7,1. Até 7 dias
+302,63,3,2025-03-17,Tarde,Não,Realizada,18,2. De 8 a 21 dias
+303,69,2,2025-03-17,Tarde,Sim,Cancelada,20,2. De 8 a 21 dias
+304,115,2,2025-03-17,Manhã,Não,Falta,26,3. Mais de 21 dias
+305,88,4,2025-03-17,Tarde,Sim,Realizada,3,1. Até 7 dias
+306,9,1,2025-03-17,Tarde,Não,Cancelada,36,3. Mais de 21 dias
+307,134,2,2025-03-18,Manhã,Sim,Realizada,1,1. Até 7 dias
+308,51,1,2025-03-18,Tarde,Sim,Realizada,22,3. Mais de 21 dias
+309,34,1,2025-03-18,Tarde,Sim,Realizada,6,1. Até 7 dias
+310,66,4,2025-03-18,Manhã,Não,Realizada,29,3. Mais de 21 dias
+311,40,3,2025-03-18,Manhã,Sim,Falta,36,3. Mais de 21 dias
+312,120,3,2025-03-19,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+313,119,3,2025-03-20,Tarde,Não,Realizada,6,1. Até 7 dias
+314,116,6,2025-03-20,Manhã,Sim,Realizada,4,1. Até 7 dias
+315,122,1,2025-03-20,Manhã,Não,Falta,10,2. De 8 a 21 dias
+316,13,1,2025-03-20,Tarde,Não,Realizada,46,3. Mais de 21 dias
+317,50,3,2025-03-20,Manhã,Sim,Realizada,20,2. De 8 a 21 dias
+318,133,4,2025-03-21,Manhã,Sim,Realizada,4,1. Até 7 dias
+319,146,4,2025-03-21,Manhã,Sim,Realizada,3,1. Até 7 dias
+320,104,2,2025-03-21,Tarde,Não,Realizada,3,1. Até 7 dias
+321,156,2,2025-03-21,Tarde,Não,Realizada,1,1. Até 7 dias
+322,39,3,2025-03-21,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+323,54,1,2025-03-21,Tarde,Sim,Realizada,1,1. Até 7 dias
+324,82,4,2025-03-21,Tarde,Sim,Realizada,5,1. Até 7 dias
+325,88,3,2025-03-21,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+326,124,1,2025-03-21,Tarde,Não,Realizada,1,1. Até 7 dias
+327,109,2,2025-03-24,Tarde,Sim,Realizada,54,3. Mais de 21 dias
+328,99,1,2025-03-24,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+329,147,2,2025-03-24,Tarde,Sim,Realizada,1,1. Até 7 dias
+330,54,4,2025-03-24,Tarde,Sim,Falta,6,1. Até 7 dias
+331,69,6,2025-03-24,Manhã,Sim,Realizada,4,1. Até 7 dias
+332,37,1,2025-03-24,Manhã,Não,Realizada,10,2. De 8 a 21 dias
+333,121,1,2025-03-24,Tarde,Não,Realizada,5,1. Até 7 dias
+334,132,1,2025-03-25,Manhã,Não,Realizada,1,1. Até 7 dias
+335,39,3,2025-03-25,Manhã,Sim,Realizada,54,3. Mais de 21 dias
+336,119,1,2025-03-25,Manhã,Sim,Falta,25,3. Mais de 21 dias
+337,104,2,2025-03-25,Tarde,Não,Falta,42,3. Mais de 21 dias
+338,120,5,2025-03-25,Manhã,Sim,Realizada,31,3. Mais de 21 dias
+339,36,2,2025-03-25,Manhã,Sim,Falta,33,3. Mais de 21 dias
+340,149,1,2025-03-26,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+341,96,1,2025-03-26,Manhã,Sim,Realizada,24,3. Mais de 21 dias
+342,149,1,2025-03-26,Manhã,Não,Falta,3,1. Até 7 dias
+343,31,2,2025-03-26,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+344,86,6,2025-03-26,Tarde,Sim,Falta,2,1. Até 7 dias
+345,13,4,2025-03-27,Manhã,Sim,Realizada,6,1. Até 7 dias
+346,103,3,2025-03-27,Tarde,Sim,Realizada,11,2. De 8 a 21 dias
+347,19,5,2025-03-27,Tarde,Não,Realizada,11,2. De 8 a 21 dias
+348,129,6,2025-03-28,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+349,112,5,2025-03-28,Tarde,Sim,Falta,4,1. Até 7 dias
+350,122,1,2025-03-31,Manhã,Não,Realizada,6,1. Até 7 dias
+351,155,4,2025-03-31,Manhã,Sim,Realizada,5,1. Até 7 dias
+352,38,3,2025-03-31,Tarde,Não,Realizada,6,1. Até 7 dias
+353,126,1,2025-04-01,Tarde,Não,Realizada,7,1. Até 7 dias
+354,31,2,2025-04-01,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+355,25,1,2025-04-01,Manhã,Sim,Realizada,3,1. Até 7 dias
+356,18,5,2025-04-01,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+357,26,4,2025-04-01,Tarde,Sim,Realizada,12,2. De 8 a 21 dias
+358,92,3,2025-04-01,Manhã,Não,Falta,56,3. Mais de 21 dias
+359,14,5,2025-04-01,Tarde,Não,Realizada,5,1. Até 7 dias
+360,69,1,2025-04-01,Manhã,Sim,Realizada,54,3. Mais de 21 dias
+361,96,5,2025-04-02,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+362,37,4,2025-04-02,Tarde,Não,Realizada,1,1. Até 7 dias
+363,121,1,2025-04-02,Manhã,Sim,Cancelada,2,1. Até 7 dias
+364,49,2,2025-04-02,Tarde,Sim,Realizada,5,1. Até 7 dias
+365,90,5,2025-04-02,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+366,72,4,2025-04-02,Tarde,Sim,Realizada,30,3. Mais de 21 dias
+367,31,4,2025-04-02,Manhã,Sim,Falta,3,1. Até 7 dias
+368,88,1,2025-04-03,Manhã,Sim,Realizada,2,1. Até 7 dias
+369,41,2,2025-04-03,Tarde,Não,Realizada,30,3. Mais de 21 dias
+370,123,1,2025-04-03,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+371,158,2,2025-04-04,Tarde,Sim,Realizada,46,3. Mais de 21 dias
+372,34,5,2025-04-04,Tarde,Não,Realizada,2,1. Até 7 dias
+373,55,2,2025-04-04,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+374,23,5,2025-04-07,Tarde,Sim,Realizada,25,3. Mais de 21 dias
+375,66,2,2025-04-07,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+376,27,5,2025-04-07,Manhã,Não,Realizada,7,1. Até 7 dias
+377,90,1,2025-04-07,Tarde,Sim,Realizada,40,3. Mais de 21 dias
+378,104,5,2025-04-07,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+379,37,2,2025-04-07,Tarde,Não,Realizada,1,1. Até 7 dias
+380,152,1,2025-04-07,Manhã,Sim,Realizada,7,1. Até 7 dias
+381,38,4,2025-04-07,Tarde,Sim,Cancelada,5,1. Até 7 dias
+382,142,2,2025-04-07,Manhã,Não,Realizada,42,3. Mais de 21 dias
+383,74,5,2025-04-07,Manhã,Sim,Realizada,3,1. Até 7 dias
+384,110,1,2025-04-08,Tarde,Não,Realizada,1,1. Até 7 dias
+385,113,6,2025-04-08,Manhã,Não,Falta,5,1. Até 7 dias
+386,29,2,2025-04-08,Manhã,Sim,Falta,18,2. De 8 a 21 dias
+387,25,2,2025-04-08,Tarde,Sim,Falta,21,2. De 8 a 21 dias
+388,146,1,2025-04-08,Manhã,Sim,Falta,48,3. Mais de 21 dias
+389,81,1,2025-04-08,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+390,157,5,2025-04-08,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+391,74,2,2025-04-08,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+392,157,1,2025-04-08,Manhã,Sim,Realizada,53,3. Mais de 21 dias
+393,39,2,2025-04-09,Manhã,Não,Realizada,2,1. Até 7 dias
+394,38,4,2025-04-09,Manhã,Não,Realizada,7,1. Até 7 dias
+395,79,6,2025-04-09,Manhã,Não,Realizada,32,3. Mais de 21 dias
+396,124,1,2025-04-09,Manhã,Não,Realizada,35,3. Mais de 21 dias
+397,60,1,2025-04-09,Tarde,Não,Realizada,10,2. De 8 a 21 dias
+398,133,2,2025-04-09,Manhã,Não,Falta,11,2. De 8 a 21 dias
+399,74,3,2025-04-09,Manhã,Não,Falta,2,1. Até 7 dias
+400,54,4,2025-04-09,Manhã,Sim,Realizada,7,1. Até 7 dias
+401,136,1,2025-04-10,Manhã,Sim,Falta,26,3. Mais de 21 dias
+402,133,5,2025-04-10,Tarde,Não,Falta,5,1. Até 7 dias
+403,89,2,2025-04-10,Tarde,Não,Realizada,20,2. De 8 a 21 dias
+404,114,4,2025-04-10,Tarde,Não,Realizada,3,1. Até 7 dias
+405,52,2,2025-04-10,Tarde,Não,Realizada,24,3. Mais de 21 dias
+406,3,3,2025-04-11,Manhã,Sim,Realizada,4,1. Até 7 dias
+407,59,6,2025-04-11,Manhã,Não,Falta,9,2. De 8 a 21 dias
+408,78,1,2025-04-11,Tarde,Sim,Cancelada,4,1. Até 7 dias
+409,40,1,2025-04-11,Manhã,Sim,Realizada,4,1. Até 7 dias
+410,103,2,2025-04-11,Manhã,Não,Realizada,5,1. Até 7 dias
+411,113,4,2025-04-14,Tarde,Sim,Realizada,1,1. Até 7 dias
+412,129,2,2025-04-14,Tarde,Sim,Realizada,3,1. Até 7 dias
+413,121,1,2025-04-14,Tarde,Não,Falta,58,3. Mais de 21 dias
+414,104,6,2025-04-14,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+415,146,1,2025-04-15,Manhã,Sim,Realizada,6,1. Até 7 dias
+416,19,2,2025-04-15,Tarde,Não,Realizada,15,2. De 8 a 21 dias
+417,160,6,2025-04-15,Manhã,Sim,Realizada,18,2. De 8 a 21 dias
+418,15,1,2025-04-15,Manhã,Sim,Realizada,28,3. Mais de 21 dias
+419,58,3,2025-04-15,Tarde,Não,Realizada,27,3. Mais de 21 dias
+420,94,2,2025-04-15,Manhã,Sim,Realizada,10,2. De 8 a 21 dias
+421,53,3,2025-04-15,Manhã,Sim,Realizada,10,2. De 8 a 21 dias
+422,116,6,2025-04-15,Tarde,Sim,Realizada,5,1. Até 7 dias
+423,96,5,2025-04-16,Tarde,Não,Realizada,5,1. Até 7 dias
+424,99,3,2025-04-16,Manhã,Não,Falta,1,1. Até 7 dias
+425,36,3,2025-04-16,Manhã,Não,Cancelada,12,2. De 8 a 21 dias
+426,127,1,2025-04-16,Tarde,Não,Falta,43,3. Mais de 21 dias
+427,150,4,2025-04-16,Tarde,Sim,Realizada,28,3. Mais de 21 dias
+428,14,3,2025-04-17,Tarde,Sim,Realizada,4,1. Até 7 dias
+429,36,1,2025-04-17,Tarde,Não,Realizada,54,3. Mais de 21 dias
+430,160,2,2025-04-17,Manhã,Não,Realizada,16,2. De 8 a 21 dias
+431,89,5,2025-04-17,Manhã,Não,Realizada,3,1. Até 7 dias
+432,94,2,2025-04-17,Tarde,Sim,Realizada,41,3. Mais de 21 dias
+433,27,1,2025-04-17,Manhã,Não,Realizada,4,1. Até 7 dias
+434,33,5,2025-04-18,Manhã,Sim,Realizada,2,1. Até 7 dias
+435,96,4,2025-04-18,Manhã,Não,Falta,14,2. De 8 a 21 dias
+436,98,2,2025-04-18,Manhã,Não,Realizada,3,1. Até 7 dias
+437,85,2,2025-04-21,Manhã,Sim,Realizada,50,3. Mais de 21 dias
+438,68,5,2025-04-21,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+439,98,1,2025-04-21,Tarde,Não,Realizada,7,1. Até 7 dias
+440,142,3,2025-04-21,Manhã,Não,Realizada,14,2. De 8 a 21 dias
+441,73,3,2025-04-22,Manhã,Sim,Realizada,5,1. Até 7 dias
+442,121,4,2025-04-22,Tarde,Sim,Realizada,5,1. Até 7 dias
+443,91,5,2025-04-22,Manhã,Não,Falta,58,3. Mais de 21 dias
+444,84,2,2025-04-22,Manhã,Não,Falta,7,1. Até 7 dias
+445,29,3,2025-04-22,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+446,59,4,2025-04-22,Manhã,Não,Falta,9,2. De 8 a 21 dias
+447,99,1,2025-04-22,Tarde,Sim,Realizada,1,1. Até 7 dias
+448,124,6,2025-04-23,Manhã,Sim,Realizada,57,3. Mais de 21 dias
+449,2,5,2025-04-23,Manhã,Sim,Realizada,1,1. Até 7 dias
+450,20,5,2025-04-23,Tarde,Sim,Falta,34,3. Mais de 21 dias
+451,48,4,2025-04-23,Manhã,Sim,Realizada,4,1. Até 7 dias
+452,114,6,2025-04-23,Manhã,Sim,Cancelada,2,1. Até 7 dias
+453,24,3,2025-04-23,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+454,12,2,2025-04-24,Manhã,Não,Realizada,3,1. Até 7 dias
+455,74,1,2025-04-24,Manhã,Sim,Realizada,17,2. De 8 a 21 dias
+456,101,4,2025-04-24,Tarde,Sim,Realizada,2,1. Até 7 dias
+457,115,1,2025-04-24,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+458,93,3,2025-04-24,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+459,133,4,2025-04-24,Manhã,Não,Realizada,22,3. Mais de 21 dias
+460,97,3,2025-04-25,Manhã,Não,Cancelada,13,2. De 8 a 21 dias
+461,153,1,2025-04-25,Tarde,Sim,Realizada,2,1. Até 7 dias
+462,33,1,2025-04-25,Tarde,Sim,Realizada,3,1. Até 7 dias
+463,11,6,2025-04-25,Manhã,Sim,Realizada,7,1. Até 7 dias
+464,117,3,2025-04-25,Manhã,Sim,Realizada,53,3. Mais de 21 dias
+465,125,2,2025-04-25,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+466,123,3,2025-04-25,Manhã,Não,Cancelada,21,2. De 8 a 21 dias
+467,122,6,2025-04-25,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+468,59,3,2025-04-28,Tarde,Não,Falta,16,2. De 8 a 21 dias
+469,144,1,2025-04-28,Manhã,Sim,Realizada,2,1. Até 7 dias
+470,138,2,2025-04-28,Tarde,Não,Realizada,28,3. Mais de 21 dias
+471,3,4,2025-04-29,Manhã,Sim,Realizada,4,1. Até 7 dias
+472,60,2,2025-04-29,Manhã,Sim,Falta,3,1. Até 7 dias
+473,158,1,2025-04-29,Manhã,Sim,Realizada,7,1. Até 7 dias
+474,64,3,2025-04-30,Tarde,Sim,Realizada,38,3. Mais de 21 dias
+475,96,4,2025-04-30,Tarde,Não,Falta,1,1. Até 7 dias
+476,77,5,2025-04-30,Tarde,Sim,Realizada,46,3. Mais de 21 dias
+477,52,2,2025-04-30,Tarde,Sim,Realizada,52,3. Mais de 21 dias
+478,2,2,2025-04-30,Manhã,Sim,Cancelada,11,2. De 8 a 21 dias
+479,13,3,2025-05-01,Manhã,Sim,Falta,1,1. Até 7 dias
+480,105,6,2025-05-01,Manhã,Não,Realizada,59,3. Mais de 21 dias
+481,104,6,2025-05-01,Manhã,Não,Realizada,31,3. Mais de 21 dias
+482,121,1,2025-05-01,Manhã,Sim,Realizada,4,1. Até 7 dias
+483,90,5,2025-05-01,Tarde,Sim,Realizada,6,1. Até 7 dias
+484,46,3,2025-05-01,Manhã,Não,Realizada,2,1. Até 7 dias
+485,123,3,2025-05-02,Tarde,Não,Realizada,4,1. Até 7 dias
+486,64,3,2025-05-02,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+487,86,2,2025-05-02,Manhã,Não,Falta,50,3. Mais de 21 dias
+488,55,2,2025-05-02,Tarde,Não,Falta,24,3. Mais de 21 dias
+489,146,6,2025-05-02,Tarde,Sim,Realizada,9,2. De 8 a 21 dias
+490,80,2,2025-05-02,Tarde,Não,Realizada,40,3. Mais de 21 dias
+491,98,5,2025-05-05,Tarde,Sim,Falta,45,3. Mais de 21 dias
+492,95,4,2025-05-05,Tarde,Não,Realizada,47,3. Mais de 21 dias
+493,62,3,2025-05-05,Tarde,Não,Cancelada,3,1. Até 7 dias
+494,140,2,2025-05-05,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+495,42,3,2025-05-05,Tarde,Sim,Realizada,1,1. Até 7 dias
+496,139,3,2025-05-05,Manhã,Não,Falta,1,1. Até 7 dias
+497,144,3,2025-05-06,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+498,7,5,2025-05-06,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+499,22,6,2025-05-06,Manhã,Sim,Realizada,25,3. Mais de 21 dias
+500,112,6,2025-05-06,Manhã,Não,Realizada,17,2. De 8 a 21 dias
+501,116,3,2025-05-06,Manhã,Sim,Realizada,6,1. Até 7 dias
+502,1,6,2025-05-06,Manhã,Sim,Realizada,57,3. Mais de 21 dias
+503,31,1,2025-05-06,Manhã,Não,Realizada,6,1. Até 7 dias
+504,113,4,2025-05-06,Tarde,Sim,Realizada,4,1. Até 7 dias
+505,3,2,2025-05-06,Manhã,Não,Realizada,1,1. Até 7 dias
+506,29,2,2025-05-07,Tarde,Sim,Realizada,9,2. De 8 a 21 dias
+507,129,4,2025-05-07,Manhã,Sim,Cancelada,8,2. De 8 a 21 dias
+508,16,1,2025-05-07,Manhã,Não,Falta,5,1. Até 7 dias
+509,151,2,2025-05-07,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+510,17,2,2025-05-07,Manhã,Não,Realizada,50,3. Mais de 21 dias
+511,74,6,2025-05-07,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+512,63,4,2025-05-07,Manhã,Sim,Realizada,32,3. Mais de 21 dias
+513,46,4,2025-05-07,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+514,58,3,2025-05-08,Tarde,Sim,Realizada,7,1. Até 7 dias
+515,38,1,2025-05-08,Tarde,Não,Falta,1,1. Até 7 dias
+516,109,5,2025-05-08,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+517,71,2,2025-05-08,Manhã,Sim,Realizada,4,1. Até 7 dias
+518,89,2,2025-05-08,Manhã,Não,Realizada,5,1. Até 7 dias
+519,43,1,2025-05-09,Manhã,Sim,Realizada,4,1. Até 7 dias
+520,83,3,2025-05-09,Manhã,Não,Falta,37,3. Mais de 21 dias
+521,155,3,2025-05-09,Tarde,Não,Realizada,6,1. Até 7 dias
+522,81,1,2025-05-09,Manhã,Não,Falta,38,3. Mais de 21 dias
+523,72,1,2025-05-12,Tarde,Não,Falta,39,3. Mais de 21 dias
+524,76,5,2025-05-12,Tarde,Não,Falta,41,3. Mais de 21 dias
+525,58,5,2025-05-12,Tarde,Não,Realizada,42,3. Mais de 21 dias
+526,126,6,2025-05-12,Tarde,Não,Realizada,15,2. De 8 a 21 dias
+527,30,1,2025-05-12,Tarde,Sim,Realizada,2,1. Até 7 dias
+528,123,2,2025-05-12,Tarde,Sim,Realizada,24,3. Mais de 21 dias
+529,70,2,2025-05-12,Manhã,Sim,Realizada,5,1. Até 7 dias
+530,122,4,2025-05-12,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+531,141,2,2025-05-13,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+532,42,5,2025-05-13,Manhã,Não,Realizada,47,3. Mais de 21 dias
+533,30,5,2025-05-13,Tarde,Não,Realizada,55,3. Mais de 21 dias
+534,10,6,2025-05-13,Manhã,Sim,Realizada,5,1. Até 7 dias
+535,74,3,2025-05-13,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+536,17,4,2025-05-14,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+537,27,4,2025-05-14,Manhã,Sim,Realizada,4,1. Até 7 dias
+538,35,6,2025-05-14,Manhã,Não,Realizada,7,1. Até 7 dias
+539,18,4,2025-05-14,Manhã,Não,Cancelada,5,1. Até 7 dias
+540,148,2,2025-05-14,Tarde,Não,Realizada,1,1. Até 7 dias
+541,82,2,2025-05-14,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+542,71,1,2025-05-14,Tarde,Sim,Realizada,7,1. Até 7 dias
+543,115,5,2025-05-15,Manhã,Sim,Realizada,6,1. Até 7 dias
+544,27,1,2025-05-15,Manhã,Sim,Realizada,30,3. Mais de 21 dias
+545,133,2,2025-05-15,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+546,140,5,2025-05-15,Manhã,Não,Realizada,5,1. Até 7 dias
+547,15,5,2025-05-15,Tarde,Não,Falta,13,2. De 8 a 21 dias
+548,1,2,2025-05-16,Tarde,Sim,Realizada,4,1. Até 7 dias
+549,26,6,2025-05-16,Manhã,Não,Realizada,6,1. Até 7 dias
+550,31,1,2025-05-16,Manhã,Não,Realizada,5,1. Até 7 dias
+551,124,6,2025-05-16,Manhã,Sim,Realizada,2,1. Até 7 dias
+552,68,3,2025-05-16,Tarde,Não,Realizada,18,2. De 8 a 21 dias
+553,61,1,2025-05-16,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+554,100,3,2025-05-16,Manhã,Não,Falta,20,2. De 8 a 21 dias
+555,103,1,2025-05-16,Tarde,Sim,Realizada,3,1. Até 7 dias
+556,58,1,2025-05-16,Tarde,Sim,Realizada,30,3. Mais de 21 dias
+557,152,6,2025-05-16,Tarde,Não,Falta,2,1. Até 7 dias
+558,132,2,2025-05-16,Manhã,Sim,Realizada,7,1. Até 7 dias
+559,98,1,2025-05-16,Manhã,Sim,Realizada,40,3. Mais de 21 dias
+560,101,1,2025-05-19,Manhã,Sim,Realizada,2,1. Até 7 dias
+561,39,1,2025-05-19,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+562,85,3,2025-05-19,Manhã,Sim,Falta,18,2. De 8 a 21 dias
+563,129,3,2025-05-19,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+564,71,2,2025-05-19,Tarde,Não,Realizada,18,2. De 8 a 21 dias
+565,143,2,2025-05-19,Manhã,Sim,Falta,17,2. De 8 a 21 dias
+566,14,2,2025-05-20,Tarde,Não,Realizada,38,3. Mais de 21 dias
+567,140,6,2025-05-20,Manhã,Sim,Falta,36,3. Mais de 21 dias
+568,79,1,2025-05-20,Tarde,Sim,Falta,37,3. Mais de 21 dias
+569,79,2,2025-05-20,Tarde,Não,Realizada,10,2. De 8 a 21 dias
+570,138,3,2025-05-20,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+571,151,6,2025-05-20,Manhã,Não,Realizada,11,2. De 8 a 21 dias
+572,127,5,2025-05-21,Tarde,Não,Cancelada,4,1. Até 7 dias
+573,104,5,2025-05-21,Tarde,Não,Falta,29,3. Mais de 21 dias
+574,50,5,2025-05-21,Manhã,Não,Realizada,20,2. De 8 a 21 dias
+575,28,2,2025-05-21,Tarde,Sim,Realizada,7,1. Até 7 dias
+576,29,2,2025-05-22,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+577,82,2,2025-05-22,Tarde,Não,Realizada,18,2. De 8 a 21 dias
+578,109,4,2025-05-22,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+579,104,6,2025-05-22,Manhã,Não,Falta,3,1. Até 7 dias
+580,67,4,2025-05-22,Manhã,Não,Realizada,3,1. Até 7 dias
+581,128,1,2025-05-22,Tarde,Não,Cancelada,10,2. De 8 a 21 dias
+582,90,2,2025-05-22,Tarde,Sim,Cancelada,31,3. Mais de 21 dias
+583,32,1,2025-05-23,Manhã,Não,Realizada,2,1. Até 7 dias
+584,87,4,2025-05-23,Manhã,Não,Cancelada,17,2. De 8 a 21 dias
+585,76,2,2025-05-23,Manhã,Não,Realizada,6,1. Até 7 dias
+586,33,1,2025-05-23,Tarde,Sim,Realizada,49,3. Mais de 21 dias
+587,44,6,2025-05-26,Manhã,Sim,Realizada,5,1. Até 7 dias
+588,126,1,2025-05-26,Tarde,Não,Falta,10,2. De 8 a 21 dias
+589,52,6,2025-05-26,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+590,32,3,2025-05-26,Manhã,Sim,Realizada,6,1. Até 7 dias
+591,83,2,2025-05-26,Tarde,Sim,Realizada,2,1. Até 7 dias
+592,131,1,2025-05-26,Manhã,Não,Realizada,18,2. De 8 a 21 dias
+593,69,1,2025-05-27,Manhã,Sim,Realizada,3,1. Até 7 dias
+594,11,4,2025-05-27,Tarde,Sim,Realizada,1,1. Até 7 dias
+595,64,1,2025-05-27,Manhã,Sim,Realizada,2,1. Até 7 dias
+596,56,1,2025-05-27,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+597,85,2,2025-05-28,Manhã,Não,Realizada,41,3. Mais de 21 dias
+598,4,3,2025-05-28,Manhã,Não,Falta,49,3. Mais de 21 dias
+599,2,3,2025-05-28,Manhã,Sim,Realizada,1,1. Até 7 dias
+600,143,4,2025-05-28,Manhã,Não,Falta,17,2. De 8 a 21 dias
+601,155,4,2025-05-29,Manhã,Sim,Realizada,1,1. Até 7 dias
+602,120,2,2025-05-29,Manhã,Não,Realizada,5,1. Até 7 dias
+603,103,1,2025-05-29,Manhã,Não,Falta,4,1. Até 7 dias
+604,78,3,2025-05-30,Manhã,Sim,Realizada,1,1. Até 7 dias
+605,110,3,2025-05-30,Tarde,Sim,Realizada,6,1. Até 7 dias
+606,121,4,2025-05-30,Tarde,Sim,Realizada,2,1. Até 7 dias
+607,50,5,2025-05-30,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+608,109,1,2025-06-02,Manhã,Sim,Cancelada,1,1. Até 7 dias
+609,3,3,2025-06-02,Manhã,Sim,Cancelada,25,3. Mais de 21 dias
+610,141,2,2025-06-02,Manhã,Sim,Realizada,1,1. Até 7 dias
+611,59,4,2025-06-02,Tarde,Não,Realizada,3,1. Até 7 dias
+612,129,6,2025-06-02,Tarde,Não,Falta,24,3. Mais de 21 dias
+613,86,2,2025-06-02,Manhã,Sim,Realizada,5,1. Até 7 dias
+614,64,3,2025-06-02,Tarde,Sim,Cancelada,6,1. Até 7 dias
+615,67,2,2025-06-02,Manhã,Não,Falta,17,2. De 8 a 21 dias
+616,48,1,2025-06-03,Tarde,Não,Realizada,13,2. De 8 a 21 dias
+617,150,1,2025-06-03,Tarde,Sim,Realizada,5,1. Até 7 dias
+618,57,4,2025-06-03,Tarde,Sim,Realizada,1,1. Até 7 dias
+619,111,5,2025-06-04,Manhã,Não,Realizada,57,3. Mais de 21 dias
+620,56,4,2025-06-04,Manhã,Sim,Falta,17,2. De 8 a 21 dias
+621,84,5,2025-06-04,Manhã,Não,Falta,30,3. Mais de 21 dias
+622,126,1,2025-06-04,Manhã,Sim,Realizada,1,1. Até 7 dias
+623,55,1,2025-06-04,Tarde,Sim,Realizada,52,3. Mais de 21 dias
+624,98,4,2025-06-05,Manhã,Não,Falta,2,1. Até 7 dias
+625,10,5,2025-06-05,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+626,76,4,2025-06-05,Tarde,Sim,Realizada,27,3. Mais de 21 dias
+627,151,5,2025-06-05,Manhã,Sim,Realizada,6,1. Até 7 dias
+628,137,2,2025-06-05,Manhã,Não,Realizada,20,2. De 8 a 21 dias
+629,143,1,2025-06-05,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+630,91,2,2025-06-05,Manhã,Sim,Realizada,1,1. Até 7 dias
+631,118,2,2025-06-06,Tarde,Não,Realizada,6,1. Até 7 dias
+632,122,1,2025-06-06,Tarde,Não,Falta,12,2. De 8 a 21 dias
+633,15,6,2025-06-06,Tarde,Sim,Realizada,5,1. Até 7 dias
+634,110,5,2025-06-06,Manhã,Sim,Realizada,2,1. Até 7 dias
+635,95,5,2025-06-06,Manhã,Sim,Falta,51,3. Mais de 21 dias
+636,103,1,2025-06-06,Manhã,Não,Realizada,58,3. Mais de 21 dias
+637,5,2,2025-06-06,Manhã,Não,Realizada,32,3. Mais de 21 dias
+638,86,2,2025-06-09,Manhã,Sim,Realizada,41,3. Mais de 21 dias
+639,139,1,2025-06-09,Manhã,Não,Falta,40,3. Mais de 21 dias
+640,85,5,2025-06-09,Tarde,Não,Realizada,31,3. Mais de 21 dias
+641,27,6,2025-06-09,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+642,12,6,2025-06-09,Manhã,Sim,Realizada,2,1. Até 7 dias
+643,143,3,2025-06-09,Tarde,Não,Realizada,19,2. De 8 a 21 dias
+644,160,3,2025-06-09,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+645,36,1,2025-06-10,Manhã,Não,Realizada,5,1. Até 7 dias
+646,66,2,2025-06-10,Manhã,Sim,Realizada,7,1. Até 7 dias
+647,125,3,2025-06-10,Tarde,Não,Realizada,59,3. Mais de 21 dias
+648,23,2,2025-06-11,Manhã,Sim,Realizada,5,1. Até 7 dias
+649,149,2,2025-06-11,Tarde,Sim,Realizada,5,1. Até 7 dias
+650,106,6,2025-06-11,Tarde,Sim,Realizada,5,1. Até 7 dias
+651,24,4,2025-06-11,Tarde,Não,Realizada,7,1. Até 7 dias
+652,140,5,2025-06-11,Tarde,Não,Realizada,13,2. De 8 a 21 dias
+653,33,5,2025-06-11,Manhã,Sim,Cancelada,24,3. Mais de 21 dias
+654,159,5,2025-06-11,Manhã,Sim,Realizada,3,1. Até 7 dias
+655,19,2,2025-06-11,Manhã,Sim,Cancelada,26,3. Mais de 21 dias
+656,45,5,2025-06-12,Tarde,Sim,Falta,15,2. De 8 a 21 dias
+657,85,1,2025-06-12,Manhã,Não,Realizada,3,1. Até 7 dias
+658,138,3,2025-06-12,Tarde,Sim,Realizada,36,3. Mais de 21 dias
+659,143,2,2025-06-12,Tarde,Sim,Realizada,7,1. Até 7 dias
+660,73,6,2025-06-12,Manhã,Sim,Realizada,6,1. Até 7 dias
+661,116,4,2025-06-12,Manhã,Sim,Realizada,60,3. Mais de 21 dias
+662,28,2,2025-06-12,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+663,135,2,2025-06-12,Manhã,Sim,Realizada,40,3. Mais de 21 dias
+664,88,1,2025-06-12,Manhã,Sim,Realizada,33,3. Mais de 21 dias
+665,65,2,2025-06-12,Manhã,Sim,Realizada,3,1. Até 7 dias
+666,73,3,2025-06-12,Tarde,Não,Falta,36,3. Mais de 21 dias
+667,58,3,2025-06-12,Manhã,Sim,Realizada,6,1. Até 7 dias
+668,141,3,2025-06-12,Manhã,Não,Realizada,7,1. Até 7 dias
+669,10,2,2025-06-12,Tarde,Não,Falta,20,2. De 8 a 21 dias
+670,126,2,2025-06-13,Manhã,Não,Realizada,5,1. Até 7 dias
+671,9,1,2025-06-13,Manhã,Não,Realizada,7,1. Até 7 dias
+672,13,3,2025-06-13,Tarde,Não,Realizada,18,2. De 8 a 21 dias
+673,152,2,2025-06-13,Tarde,Não,Falta,6,1. Até 7 dias
+674,60,1,2025-06-13,Manhã,Não,Realizada,3,1. Até 7 dias
+675,136,6,2025-06-16,Manhã,Não,Realizada,4,1. Até 7 dias
+676,30,5,2025-06-16,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+677,95,5,2025-06-16,Tarde,Não,Falta,2,1. Até 7 dias
+678,25,1,2025-06-16,Tarde,Não,Realizada,12,2. De 8 a 21 dias
+679,29,4,2025-06-16,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+680,54,3,2025-06-16,Tarde,Não,Realizada,5,1. Até 7 dias
+681,46,5,2025-06-16,Manhã,Sim,Realizada,7,1. Até 7 dias
+682,75,1,2025-06-16,Manhã,Não,Realizada,37,3. Mais de 21 dias
+683,3,2,2025-06-16,Tarde,Sim,Realizada,4,1. Até 7 dias
+684,142,3,2025-06-16,Manhã,Sim,Realizada,4,1. Até 7 dias
+685,2,3,2025-06-17,Manhã,Sim,Realizada,32,3. Mais de 21 dias
+686,61,2,2025-06-17,Tarde,Não,Realizada,13,2. De 8 a 21 dias
+687,35,5,2025-06-17,Manhã,Sim,Realizada,1,1. Até 7 dias
+688,105,5,2025-06-17,Tarde,Não,Realizada,47,3. Mais de 21 dias
+689,144,2,2025-06-17,Manhã,Não,Realizada,3,1. Até 7 dias
+690,104,2,2025-06-17,Tarde,Sim,Realizada,12,2. De 8 a 21 dias
+691,71,2,2025-06-17,Tarde,Sim,Realizada,2,1. Até 7 dias
+692,129,5,2025-06-18,Tarde,Não,Realizada,6,1. Até 7 dias
+693,131,2,2025-06-18,Tarde,Não,Realizada,17,2. De 8 a 21 dias
+694,124,1,2025-06-18,Tarde,Sim,Realizada,14,2. De 8 a 21 dias
+695,134,2,2025-06-18,Tarde,Sim,Realizada,6,1. Até 7 dias
+696,47,2,2025-06-18,Tarde,Sim,Falta,36,3. Mais de 21 dias
+697,142,1,2025-06-19,Manhã,Não,Realizada,46,3. Mais de 21 dias
+698,86,3,2025-06-19,Manhã,Não,Realizada,2,1. Até 7 dias
+699,11,5,2025-06-19,Manhã,Não,Realizada,18,2. De 8 a 21 dias
+700,130,3,2025-06-19,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+701,139,1,2025-06-20,Tarde,Não,Cancelada,11,2. De 8 a 21 dias
+702,78,3,2025-06-20,Tarde,Sim,Realizada,35,3. Mais de 21 dias
+703,87,4,2025-06-20,Manhã,Não,Realizada,26,3. Mais de 21 dias
+704,152,3,2025-06-20,Tarde,Sim,Realizada,2,1. Até 7 dias
+705,77,5,2025-06-20,Tarde,Sim,Realizada,3,1. Até 7 dias
+706,45,6,2025-06-20,Tarde,Não,Realizada,5,1. Até 7 dias
+707,39,5,2025-06-23,Tarde,Sim,Realizada,5,1. Até 7 dias
+708,120,1,2025-06-23,Tarde,Não,Falta,6,1. Até 7 dias
+709,10,1,2025-06-23,Tarde,Sim,Realizada,6,1. Até 7 dias
+710,65,1,2025-06-23,Manhã,Não,Realizada,7,1. Até 7 dias
+711,81,5,2025-06-23,Tarde,Sim,Realizada,37,3. Mais de 21 dias
+712,15,3,2025-06-23,Tarde,Sim,Realizada,1,1. Até 7 dias
+713,95,3,2025-06-24,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+714,3,2,2025-06-24,Manhã,Sim,Falta,9,2. De 8 a 21 dias
+715,122,1,2025-06-24,Tarde,Não,Realizada,21,2. De 8 a 21 dias
+716,72,1,2025-06-24,Manhã,Sim,Falta,38,3. Mais de 21 dias
+717,39,3,2025-06-24,Manhã,Sim,Realizada,5,1. Até 7 dias
+718,51,1,2025-06-24,Tarde,Sim,Realizada,6,1. Até 7 dias
+719,41,4,2025-06-24,Tarde,Sim,Falta,29,3. Mais de 21 dias
+720,33,1,2025-06-24,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+721,130,3,2025-06-25,Manhã,Não,Realizada,7,1. Até 7 dias
+722,32,1,2025-06-25,Manhã,Sim,Realizada,7,1. Até 7 dias
+723,96,1,2025-06-25,Tarde,Não,Realizada,2,1. Até 7 dias
+724,147,3,2025-06-25,Tarde,Sim,Realizada,56,3. Mais de 21 dias
+725,132,2,2025-06-25,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+726,26,4,2025-06-25,Manhã,Não,Falta,39,3. Mais de 21 dias
+727,76,4,2025-06-25,Tarde,Sim,Realizada,21,2. De 8 a 21 dias
+728,46,2,2025-06-25,Manhã,Sim,Realizada,3,1. Até 7 dias
+729,58,5,2025-06-26,Tarde,Não,Realizada,8,2. De 8 a 21 dias
+730,44,5,2025-06-26,Tarde,Não,Falta,12,2. De 8 a 21 dias
+731,119,5,2025-06-26,Tarde,Sim,Realizada,1,1. Até 7 dias
+732,92,4,2025-06-26,Manhã,Sim,Realizada,46,3. Mais de 21 dias
+733,85,1,2025-06-26,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+734,82,1,2025-06-26,Tarde,Sim,Realizada,3,1. Até 7 dias
+735,143,4,2025-06-26,Tarde,Não,Realizada,36,3. Mais de 21 dias
+736,113,6,2025-06-27,Tarde,Sim,Realizada,6,1. Até 7 dias
+737,97,1,2025-06-27,Manhã,Sim,Realizada,2,1. Até 7 dias
+738,132,4,2025-06-27,Tarde,Sim,Realizada,4,1. Até 7 dias
+739,58,4,2025-06-27,Tarde,Sim,Realizada,16,2. De 8 a 21 dias
+740,28,1,2025-06-30,Manhã,Sim,Realizada,37,3. Mais de 21 dias
+741,111,3,2025-06-30,Manhã,Não,Cancelada,41,3. Mais de 21 dias
+742,146,6,2025-06-30,Tarde,Não,Realizada,39,3. Mais de 21 dias
+743,40,1,2025-06-30,Tarde,Não,Realizada,6,1. Até 7 dias
+744,157,2,2025-07-01,Manhã,Sim,Realizada,6,1. Até 7 dias
+745,97,1,2025-07-01,Tarde,Não,Falta,46,3. Mais de 21 dias
+746,108,4,2025-07-01,Manhã,Não,Falta,14,2. De 8 a 21 dias
+747,108,6,2025-07-01,Tarde,Não,Falta,21,2. De 8 a 21 dias
+748,129,2,2025-07-01,Manhã,Não,Realizada,7,1. Até 7 dias
+749,86,2,2025-07-02,Manhã,Não,Falta,3,1. Até 7 dias
+750,136,1,2025-07-02,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+751,137,1,2025-07-02,Tarde,Sim,Realizada,3,1. Até 7 dias
+752,40,3,2025-07-02,Manhã,Não,Falta,11,2. De 8 a 21 dias
+753,83,4,2025-07-02,Tarde,Não,Falta,18,2. De 8 a 21 dias
+754,131,5,2025-07-02,Manhã,Sim,Realizada,7,1. Até 7 dias
+755,53,6,2025-07-02,Tarde,Não,Realizada,5,1. Até 7 dias
+756,134,1,2025-07-03,Manhã,Sim,Realizada,3,1. Até 7 dias
+757,107,2,2025-07-03,Manhã,Não,Realizada,28,3. Mais de 21 dias
+758,71,5,2025-07-04,Manhã,Não,Falta,13,2. De 8 a 21 dias
+759,104,2,2025-07-07,Tarde,Sim,Realizada,2,1. Até 7 dias
+760,12,3,2025-07-07,Manhã,Não,Falta,31,3. Mais de 21 dias
+761,28,2,2025-07-07,Tarde,Sim,Realizada,1,1. Até 7 dias
+762,62,3,2025-07-07,Manhã,Não,Realizada,1,1. Até 7 dias
+763,104,4,2025-07-07,Manhã,Sim,Realizada,6,1. Até 7 dias
+764,21,2,2025-07-08,Tarde,Não,Realizada,6,1. Até 7 dias
+765,139,2,2025-07-08,Tarde,Não,Realizada,7,1. Até 7 dias
+766,135,1,2025-07-08,Tarde,Sim,Cancelada,43,3. Mais de 21 dias
+767,31,2,2025-07-08,Manhã,Sim,Realizada,15,2. De 8 a 21 dias
+768,140,5,2025-07-08,Tarde,Sim,Realizada,7,1. Até 7 dias
+769,8,1,2025-07-09,Manhã,Não,Realizada,22,3. Mais de 21 dias
+770,28,2,2025-07-09,Tarde,Sim,Realizada,3,1. Até 7 dias
+771,52,3,2025-07-09,Manhã,Sim,Realizada,6,1. Até 7 dias
+772,15,3,2025-07-09,Manhã,Sim,Realizada,4,1. Até 7 dias
+773,46,6,2025-07-09,Tarde,Sim,Falta,13,2. De 8 a 21 dias
+774,134,1,2025-07-09,Tarde,Não,Cancelada,7,1. Até 7 dias
+775,34,2,2025-07-09,Manhã,Sim,Realizada,36,3. Mais de 21 dias
+776,51,3,2025-07-09,Manhã,Não,Realizada,3,1. Até 7 dias
+777,150,2,2025-07-10,Tarde,Não,Falta,4,1. Até 7 dias
+778,122,2,2025-07-10,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+779,143,6,2025-07-10,Manhã,Sim,Realizada,1,1. Até 7 dias
+780,8,4,2025-07-10,Tarde,Sim,Realizada,9,2. De 8 a 21 dias
+781,96,1,2025-07-10,Tarde,Não,Realizada,2,1. Até 7 dias
+782,76,3,2025-07-10,Manhã,Não,Realizada,4,1. Até 7 dias
+783,70,5,2025-07-11,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+784,3,6,2025-07-11,Manhã,Sim,Realizada,1,1. Até 7 dias
+785,104,1,2025-07-11,Tarde,Não,Falta,2,1. Até 7 dias
+786,77,5,2025-07-11,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+787,22,6,2025-07-11,Manhã,Não,Realizada,5,1. Até 7 dias
+788,58,3,2025-07-11,Tarde,Não,Falta,11,2. De 8 a 21 dias
+789,138,1,2025-07-11,Tarde,Não,Falta,1,1. Até 7 dias
+790,141,1,2025-07-14,Tarde,Não,Realizada,2,1. Até 7 dias
+791,16,3,2025-07-14,Manhã,Sim,Falta,9,2. De 8 a 21 dias
+792,53,1,2025-07-14,Manhã,Não,Realizada,45,3. Mais de 21 dias
+793,9,1,2025-07-14,Tarde,Sim,Realizada,41,3. Mais de 21 dias
+794,113,3,2025-07-14,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+795,127,2,2025-07-14,Manhã,Não,Falta,19,2. De 8 a 21 dias
+796,84,2,2025-07-15,Manhã,Sim,Realizada,4,1. Até 7 dias
+797,142,5,2025-07-15,Tarde,Sim,Realizada,34,3. Mais de 21 dias
+798,42,1,2025-07-15,Tarde,Não,Realizada,54,3. Mais de 21 dias
+799,93,6,2025-07-15,Manhã,Sim,Realizada,3,1. Até 7 dias
+800,35,4,2025-07-15,Manhã,Sim,Realizada,4,1. Até 7 dias
+801,140,2,2025-07-15,Manhã,Sim,Realizada,34,3. Mais de 21 dias
+802,45,4,2025-07-15,Tarde,Não,Realizada,4,1. Até 7 dias
+803,76,1,2025-07-16,Tarde,Não,Realizada,19,2. De 8 a 21 dias
+804,24,6,2025-07-16,Tarde,Sim,Realizada,6,1. Até 7 dias
+805,28,1,2025-07-16,Manhã,Sim,Realizada,5,1. Até 7 dias
+806,91,2,2025-07-16,Tarde,Não,Falta,53,3. Mais de 21 dias
+807,52,3,2025-07-16,Manhã,Não,Falta,37,3. Mais de 21 dias
+808,56,3,2025-07-16,Tarde,Não,Falta,44,3. Mais de 21 dias
+809,92,1,2025-07-16,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+810,10,4,2025-07-16,Manhã,Sim,Cancelada,18,2. De 8 a 21 dias
+811,112,6,2025-07-16,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+812,30,1,2025-07-16,Tarde,Sim,Realizada,5,1. Até 7 dias
+813,127,3,2025-07-17,Manhã,Sim,Realizada,6,1. Até 7 dias
+814,81,2,2025-07-17,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+815,127,5,2025-07-17,Tarde,Sim,Realizada,9,2. De 8 a 21 dias
+816,61,5,2025-07-17,Manhã,Não,Realizada,21,2. De 8 a 21 dias
+817,53,1,2025-07-18,Manhã,Não,Realizada,2,1. Até 7 dias
+818,144,1,2025-07-18,Tarde,Não,Falta,6,1. Até 7 dias
+819,136,2,2025-07-18,Tarde,Sim,Realizada,6,1. Até 7 dias
+820,109,2,2025-07-21,Manhã,Sim,Realizada,6,1. Até 7 dias
+821,7,1,2025-07-21,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+822,12,5,2025-07-21,Tarde,Sim,Realizada,33,3. Mais de 21 dias
+823,88,3,2025-07-21,Tarde,Não,Realizada,2,1. Até 7 dias
+824,109,4,2025-07-21,Tarde,Não,Realizada,46,3. Mais de 21 dias
+825,61,5,2025-07-21,Manhã,Sim,Realizada,1,1. Até 7 dias
+826,108,1,2025-07-21,Manhã,Sim,Realizada,6,1. Até 7 dias
+827,105,2,2025-07-21,Tarde,Não,Cancelada,6,1. Até 7 dias
+828,15,1,2025-07-21,Tarde,Não,Falta,12,2. De 8 a 21 dias
+829,147,2,2025-07-22,Tarde,Não,Falta,13,2. De 8 a 21 dias
+830,12,6,2025-07-22,Tarde,Sim,Realizada,2,1. Até 7 dias
+831,139,1,2025-07-22,Manhã,Sim,Realizada,2,1. Até 7 dias
+832,108,1,2025-07-22,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+833,12,1,2025-07-22,Manhã,Sim,Realizada,7,1. Até 7 dias
+834,160,3,2025-07-22,Tarde,Não,Realizada,30,3. Mais de 21 dias
+835,83,4,2025-07-23,Manhã,Sim,Falta,45,3. Mais de 21 dias
+836,67,1,2025-07-23,Tarde,Não,Cancelada,5,1. Até 7 dias
+837,1,2,2025-07-23,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+838,73,1,2025-07-23,Tarde,Sim,Realizada,2,1. Até 7 dias
+839,90,5,2025-07-23,Manhã,Sim,Realizada,7,1. Até 7 dias
+840,28,4,2025-07-24,Tarde,Sim,Falta,51,3. Mais de 21 dias
+841,67,2,2025-07-24,Manhã,Não,Realizada,50,3. Mais de 21 dias
+842,78,1,2025-07-24,Tarde,Não,Falta,59,3. Mais de 21 dias
+843,27,2,2025-07-25,Tarde,Não,Cancelada,33,3. Mais de 21 dias
+844,33,1,2025-07-25,Manhã,Sim,Realizada,7,1. Até 7 dias
+845,56,1,2025-07-25,Manhã,Sim,Realizada,1,1. Até 7 dias
+846,75,2,2025-07-25,Tarde,Sim,Realizada,4,1. Até 7 dias
+847,9,2,2025-07-25,Manhã,Sim,Falta,19,2. De 8 a 21 dias
+848,48,2,2025-07-25,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+849,41,4,2025-07-25,Manhã,Não,Realizada,7,1. Até 7 dias
+850,52,5,2025-07-28,Manhã,Sim,Falta,1,1. Até 7 dias
+851,67,1,2025-07-28,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+852,40,5,2025-07-28,Manhã,Sim,Realizada,1,1. Até 7 dias
+853,140,5,2025-07-29,Manhã,Sim,Cancelada,43,3. Mais de 21 dias
+854,34,6,2025-07-29,Tarde,Sim,Falta,33,3. Mais de 21 dias
+855,124,6,2025-07-29,Manhã,Não,Realizada,5,1. Até 7 dias
+856,110,3,2025-07-29,Tarde,Não,Falta,8,2. De 8 a 21 dias
+857,134,4,2025-07-30,Manhã,Não,Falta,3,1. Até 7 dias
+858,84,4,2025-07-30,Manhã,Sim,Realizada,5,1. Até 7 dias
+859,113,2,2025-07-30,Tarde,Não,Falta,17,2. De 8 a 21 dias
+860,151,5,2025-07-30,Manhã,Sim,Falta,16,2. De 8 a 21 dias
+861,20,4,2025-07-30,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+862,148,1,2025-07-30,Manhã,Não,Realizada,57,3. Mais de 21 dias
+863,105,1,2025-07-30,Tarde,Não,Realizada,46,3. Mais de 21 dias
+864,28,1,2025-07-31,Manhã,Não,Realizada,2,1. Até 7 dias
+865,128,3,2025-07-31,Tarde,Não,Realizada,7,1. Até 7 dias
+866,130,1,2025-07-31,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+867,143,5,2025-07-31,Tarde,Sim,Realizada,2,1. Até 7 dias
+868,43,6,2025-07-31,Tarde,Sim,Realizada,8,2. De 8 a 21 dias
+869,75,5,2025-07-31,Tarde,Sim,Cancelada,6,1. Até 7 dias
+870,30,2,2025-08-01,Tarde,Sim,Realizada,4,1. Até 7 dias
+871,145,5,2025-08-01,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+872,139,5,2025-08-01,Manhã,Sim,Realizada,4,1. Até 7 dias
+873,86,1,2025-08-01,Manhã,Não,Realizada,4,1. Até 7 dias
+874,113,5,2025-08-01,Manhã,Não,Realizada,9,2. De 8 a 21 dias
+875,35,1,2025-08-04,Tarde,Sim,Falta,2,1. Até 7 dias
+876,69,4,2025-08-04,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+877,129,2,2025-08-04,Tarde,Não,Realizada,12,2. De 8 a 21 dias
+878,36,4,2025-08-04,Tarde,Sim,Realizada,27,3. Mais de 21 dias
+879,111,3,2025-08-05,Tarde,Sim,Falta,12,2. De 8 a 21 dias
+880,121,2,2025-08-05,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+881,45,2,2025-08-05,Manhã,Sim,Realizada,18,2. De 8 a 21 dias
+882,159,1,2025-08-05,Manhã,Não,Realizada,4,1. Até 7 dias
+883,63,1,2025-08-05,Tarde,Não,Realizada,11,2. De 8 a 21 dias
+884,73,1,2025-08-05,Manhã,Sim,Cancelada,4,1. Até 7 dias
+885,126,3,2025-08-06,Tarde,Não,Cancelada,53,3. Mais de 21 dias
+886,130,4,2025-08-06,Manhã,Não,Realizada,42,3. Mais de 21 dias
+887,128,2,2025-08-06,Manhã,Sim,Cancelada,12,2. De 8 a 21 dias
+888,73,2,2025-08-06,Manhã,Não,Realizada,20,2. De 8 a 21 dias
+889,89,4,2025-08-06,Manhã,Sim,Cancelada,41,3. Mais de 21 dias
+890,42,3,2025-08-06,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+891,19,2,2025-08-06,Manhã,Sim,Realizada,30,3. Mais de 21 dias
+892,103,1,2025-08-07,Tarde,Não,Cancelada,4,1. Até 7 dias
+893,147,2,2025-08-07,Manhã,Não,Realizada,7,1. Até 7 dias
+894,83,4,2025-08-07,Manhã,Sim,Realizada,45,3. Mais de 21 dias
+895,1,2,2025-08-07,Tarde,Não,Falta,18,2. De 8 a 21 dias
+896,9,4,2025-08-07,Manhã,Não,Realizada,25,3. Mais de 21 dias
+897,32,4,2025-08-07,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+898,114,1,2025-08-07,Manhã,Não,Realizada,27,3. Mais de 21 dias
+899,3,2,2025-08-07,Tarde,Sim,Realizada,25,3. Mais de 21 dias
+900,111,2,2025-08-07,Tarde,Sim,Realizada,5,1. Até 7 dias
+901,119,4,2025-08-08,Tarde,Não,Realizada,2,1. Até 7 dias
+902,107,3,2025-08-08,Manhã,Sim,Realizada,3,1. Até 7 dias
+903,98,4,2025-08-08,Manhã,Sim,Falta,48,3. Mais de 21 dias
+904,95,1,2025-08-08,Manhã,Sim,Realizada,4,1. Até 7 dias
+905,27,4,2025-08-08,Tarde,Sim,Realizada,2,1. Até 7 dias
+906,145,2,2025-08-08,Tarde,Não,Realizada,17,2. De 8 a 21 dias
+907,111,1,2025-08-11,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+908,131,4,2025-08-11,Manhã,Não,Realizada,3,1. Até 7 dias
+909,160,1,2025-08-11,Tarde,Sim,Realizada,20,2. De 8 a 21 dias
+910,151,1,2025-08-11,Manhã,Sim,Realizada,3,1. Até 7 dias
+911,24,4,2025-08-12,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+912,31,1,2025-08-12,Manhã,Não,Realizada,5,1. Até 7 dias
+913,151,3,2025-08-12,Manhã,Não,Realizada,52,3. Mais de 21 dias
+914,49,3,2025-08-12,Manhã,Sim,Realizada,5,1. Até 7 dias
+915,96,1,2025-08-12,Tarde,Sim,Realizada,4,1. Até 7 dias
+916,16,3,2025-08-13,Tarde,Sim,Falta,49,3. Mais de 21 dias
+917,86,2,2025-08-13,Manhã,Sim,Realizada,5,1. Até 7 dias
+918,127,1,2025-08-13,Tarde,Não,Realizada,1,1. Até 7 dias
+919,114,4,2025-08-13,Tarde,Sim,Falta,33,3. Mais de 21 dias
+920,12,5,2025-08-14,Tarde,Não,Realizada,19,2. De 8 a 21 dias
+921,135,1,2025-08-14,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+922,72,3,2025-08-14,Manhã,Sim,Falta,36,3. Mais de 21 dias
+923,106,1,2025-08-15,Manhã,Não,Realizada,7,1. Até 7 dias
+924,53,5,2025-08-15,Manhã,Não,Cancelada,13,2. De 8 a 21 dias
+925,110,5,2025-08-15,Manhã,Não,Realizada,3,1. Até 7 dias
+926,19,3,2025-08-15,Tarde,Não,Cancelada,4,1. Até 7 dias
+927,103,1,2025-08-15,Manhã,Não,Falta,7,1. Até 7 dias
+928,86,5,2025-08-15,Manhã,Sim,Falta,22,3. Mais de 21 dias
+929,157,1,2025-08-15,Manhã,Não,Falta,13,2. De 8 a 21 dias
+930,26,3,2025-08-18,Tarde,Sim,Realizada,5,1. Até 7 dias
+931,103,1,2025-08-18,Tarde,Sim,Cancelada,15,2. De 8 a 21 dias
+932,63,1,2025-08-18,Manhã,Sim,Realizada,5,1. Até 7 dias
+933,35,3,2025-08-18,Manhã,Sim,Realizada,56,3. Mais de 21 dias
+934,83,5,2025-08-18,Manhã,Não,Realizada,5,1. Até 7 dias
+935,70,3,2025-08-18,Tarde,Sim,Realizada,4,1. Até 7 dias
+936,3,1,2025-08-18,Manhã,Sim,Realizada,17,2. De 8 a 21 dias
+937,54,1,2025-08-18,Manhã,Sim,Realizada,4,1. Até 7 dias
+938,12,1,2025-08-18,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+939,2,4,2025-08-19,Manhã,Não,Falta,34,3. Mais de 21 dias
+940,149,1,2025-08-19,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+941,108,4,2025-08-19,Tarde,Sim,Falta,16,2. De 8 a 21 dias
+942,87,1,2025-08-19,Manhã,Sim,Realizada,3,1. Até 7 dias
+943,87,4,2025-08-19,Tarde,Não,Realizada,11,2. De 8 a 21 dias
+944,16,2,2025-08-19,Tarde,Sim,Realizada,9,2. De 8 a 21 dias
+945,126,5,2025-08-19,Tarde,Sim,Realizada,4,1. Até 7 dias
+946,24,3,2025-08-20,Manhã,Não,Realizada,28,3. Mais de 21 dias
+947,114,2,2025-08-20,Tarde,Não,Realizada,4,1. Até 7 dias
+948,157,2,2025-08-20,Manhã,Não,Realizada,8,2. De 8 a 21 dias
+949,23,4,2025-08-20,Manhã,Não,Falta,15,2. De 8 a 21 dias
+950,103,1,2025-08-20,Manhã,Não,Cancelada,9,2. De 8 a 21 dias
+951,131,1,2025-08-20,Manhã,Não,Realizada,17,2. De 8 a 21 dias
+952,10,3,2025-08-20,Manhã,Sim,Realizada,17,2. De 8 a 21 dias
+953,134,1,2025-08-20,Tarde,Sim,Falta,6,1. Até 7 dias
+954,144,3,2025-08-20,Tarde,Não,Realizada,1,1. Até 7 dias
+955,1,1,2025-08-20,Manhã,Não,Realizada,1,1. Até 7 dias
+956,37,4,2025-08-20,Manhã,Sim,Cancelada,27,3. Mais de 21 dias
+957,149,3,2025-08-21,Tarde,Sim,Realizada,4,1. Até 7 dias
+958,50,4,2025-08-21,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+959,106,6,2025-08-21,Tarde,Não,Falta,5,1. Até 7 dias
+960,105,2,2025-08-21,Tarde,Não,Realizada,15,2. De 8 a 21 dias
+961,63,4,2025-08-22,Tarde,Sim,Realizada,4,1. Até 7 dias
+962,128,2,2025-08-22,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+963,78,1,2025-08-22,Manhã,Não,Realizada,60,3. Mais de 21 dias
+964,28,1,2025-08-22,Manhã,Não,Realizada,4,1. Até 7 dias
+965,117,1,2025-08-22,Manhã,Sim,Falta,15,2. De 8 a 21 dias
+966,65,5,2025-08-22,Tarde,Sim,Realizada,1,1. Até 7 dias
+967,138,4,2025-08-22,Tarde,Não,Realizada,3,1. Até 7 dias
+968,89,3,2025-08-25,Tarde,Não,Realizada,3,1. Até 7 dias
+969,144,3,2025-08-25,Tarde,Não,Realizada,2,1. Até 7 dias
+970,38,2,2025-08-25,Manhã,Sim,Realizada,2,1. Até 7 dias
+971,143,4,2025-08-25,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+972,4,6,2025-08-25,Tarde,Não,Realizada,6,1. Até 7 dias
+973,77,2,2025-08-25,Tarde,Sim,Realizada,7,1. Até 7 dias
+974,11,6,2025-08-25,Manhã,Não,Realizada,2,1. Até 7 dias
+975,91,2,2025-08-25,Tarde,Não,Falta,18,2. De 8 a 21 dias
+976,53,6,2025-08-25,Manhã,Não,Cancelada,17,2. De 8 a 21 dias
+977,36,1,2025-08-26,Tarde,Não,Realizada,3,1. Até 7 dias
+978,36,6,2025-08-26,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+979,12,1,2025-08-27,Manhã,Sim,Falta,45,3. Mais de 21 dias
+980,97,3,2025-08-27,Tarde,Não,Realizada,7,1. Até 7 dias
+981,14,1,2025-08-27,Manhã,Não,Realizada,3,1. Até 7 dias
+982,102,1,2025-08-27,Manhã,Sim,Realizada,49,3. Mais de 21 dias
+983,49,3,2025-08-27,Tarde,Sim,Realizada,35,3. Mais de 21 dias
+984,16,2,2025-08-27,Manhã,Não,Falta,2,1. Até 7 dias
+985,33,6,2025-08-27,Tarde,Sim,Falta,29,3. Mais de 21 dias
+986,15,3,2025-08-27,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+987,120,4,2025-08-28,Manhã,Sim,Realizada,1,1. Até 7 dias
+988,120,3,2025-08-28,Manhã,Não,Realizada,47,3. Mais de 21 dias
+989,33,2,2025-08-28,Manhã,Não,Cancelada,36,3. Mais de 21 dias
+990,69,3,2025-08-28,Tarde,Não,Realizada,2,1. Até 7 dias
+991,126,4,2025-08-28,Manhã,Sim,Realizada,27,3. Mais de 21 dias
+992,113,5,2025-08-28,Tarde,Não,Falta,32,3. Mais de 21 dias
+993,54,1,2025-08-28,Manhã,Sim,Realizada,2,1. Até 7 dias
+994,139,6,2025-08-29,Tarde,Sim,Realizada,1,1. Até 7 dias
+995,73,2,2025-08-29,Manhã,Sim,Cancelada,17,2. De 8 a 21 dias
+996,130,4,2025-08-29,Tarde,Sim,Realizada,5,1. Até 7 dias
+997,109,3,2025-08-29,Manhã,Sim,Cancelada,6,1. Até 7 dias
+998,8,5,2025-08-29,Tarde,Não,Realizada,58,3. Mais de 21 dias
+999,50,6,2025-09-01,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+1000,113,3,2025-09-01,Manhã,Não,Realizada,14,2. De 8 a 21 dias
+1001,122,4,2025-09-01,Tarde,Não,Realizada,35,3. Mais de 21 dias
+1002,100,3,2025-09-01,Tarde,Sim,Realizada,4,1. Até 7 dias
+1003,160,4,2025-09-01,Tarde,Não,Cancelada,7,1. Até 7 dias
+1004,139,4,2025-09-02,Tarde,Sim,Realizada,1,1. Até 7 dias
+1005,93,3,2025-09-02,Manhã,Sim,Realizada,17,2. De 8 a 21 dias
+1006,153,1,2025-09-02,Manhã,Sim,Cancelada,16,2. De 8 a 21 dias
+1007,39,1,2025-09-02,Manhã,Não,Realizada,4,1. Até 7 dias
+1008,32,3,2025-09-03,Manhã,Sim,Realizada,10,2. De 8 a 21 dias
+1009,88,5,2025-09-03,Tarde,Não,Realizada,2,1. Até 7 dias
+1010,119,3,2025-09-03,Tarde,Não,Realizada,47,3. Mais de 21 dias
+1011,95,1,2025-09-03,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+1012,3,1,2025-09-03,Tarde,Sim,Realizada,6,1. Até 7 dias
+1013,137,1,2025-09-03,Manhã,Não,Realizada,1,1. Até 7 dias
+1014,128,3,2025-09-03,Manhã,Sim,Realizada,2,1. Até 7 dias
+1015,78,6,2025-09-03,Tarde,Não,Realizada,4,1. Até 7 dias
+1016,74,1,2025-09-04,Tarde,Sim,Realizada,33,3. Mais de 21 dias
+1017,39,5,2025-09-04,Manhã,Não,Realizada,26,3. Mais de 21 dias
+1018,156,2,2025-09-04,Manhã,Não,Realizada,17,2. De 8 a 21 dias
+1019,135,4,2025-09-04,Manhã,Sim,Realizada,3,1. Até 7 dias
+1020,97,2,2025-09-04,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+1021,30,5,2025-09-04,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+1022,94,1,2025-09-05,Manhã,Não,Realizada,16,2. De 8 a 21 dias
+1023,106,1,2025-09-05,Tarde,Não,Falta,1,1. Até 7 dias
+1024,121,2,2025-09-08,Manhã,Sim,Cancelada,1,1. Até 7 dias
+1025,41,4,2025-09-08,Manhã,Sim,Realizada,10,2. De 8 a 21 dias
+1026,18,4,2025-09-08,Manhã,Sim,Realizada,6,1. Até 7 dias
+1027,83,1,2025-09-08,Manhã,Não,Falta,1,1. Até 7 dias
+1028,29,5,2025-09-09,Manhã,Sim,Realizada,7,1. Até 7 dias
+1029,145,4,2025-09-09,Tarde,Sim,Realizada,1,1. Até 7 dias
+1030,31,2,2025-09-09,Manhã,Sim,Realizada,17,2. De 8 a 21 dias
+1031,51,4,2025-09-09,Tarde,Sim,Realizada,21,2. De 8 a 21 dias
+1032,80,3,2025-09-10,Tarde,Sim,Realizada,53,3. Mais de 21 dias
+1033,126,4,2025-09-10,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+1034,94,1,2025-09-10,Manhã,Sim,Realizada,37,3. Mais de 21 dias
+1035,87,6,2025-09-10,Manhã,Não,Falta,4,1. Até 7 dias
+1036,112,6,2025-09-10,Tarde,Sim,Realizada,3,1. Até 7 dias
+1037,132,6,2025-09-10,Tarde,Não,Realizada,6,1. Até 7 dias
+1038,11,3,2025-09-10,Tarde,Sim,Falta,33,3. Mais de 21 dias
+1039,35,1,2025-09-10,Manhã,Sim,Realizada,5,1. Até 7 dias
+1040,69,3,2025-09-10,Manhã,Não,Realizada,44,3. Mais de 21 dias
+1041,8,4,2025-09-10,Manhã,Sim,Realizada,5,1. Até 7 dias
+1042,132,3,2025-09-10,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+1043,120,5,2025-09-11,Tarde,Não,Realizada,11,2. De 8 a 21 dias
+1044,24,2,2025-09-11,Manhã,Não,Falta,8,2. De 8 a 21 dias
+1045,74,2,2025-09-11,Tarde,Não,Realizada,4,1. Até 7 dias
+1046,77,6,2025-09-11,Manhã,Sim,Falta,43,3. Mais de 21 dias
+1047,64,6,2025-09-11,Manhã,Sim,Realizada,5,1. Até 7 dias
+1048,53,3,2025-09-11,Tarde,Sim,Realizada,2,1. Até 7 dias
+1049,95,5,2025-09-11,Manhã,Não,Falta,47,3. Mais de 21 dias
+1050,151,3,2025-09-12,Tarde,Sim,Realizada,51,3. Mais de 21 dias
+1051,122,2,2025-09-12,Tarde,Não,Cancelada,36,3. Mais de 21 dias
+1052,94,6,2025-09-12,Manhã,Não,Realizada,54,3. Mais de 21 dias
+1053,132,5,2025-09-12,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+1054,105,3,2025-09-12,Tarde,Sim,Realizada,4,1. Até 7 dias
+1055,48,6,2025-09-12,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+1056,56,1,2025-09-12,Tarde,Sim,Falta,2,1. Até 7 dias
+1057,10,3,2025-09-12,Manhã,Não,Realizada,6,1. Até 7 dias
+1058,48,1,2025-09-15,Manhã,Não,Realizada,10,2. De 8 a 21 dias
+1059,150,2,2025-09-15,Tarde,Não,Realizada,56,3. Mais de 21 dias
+1060,155,4,2025-09-15,Manhã,Não,Falta,7,1. Até 7 dias
+1061,153,2,2025-09-16,Tarde,Não,Falta,1,1. Até 7 dias
+1062,128,3,2025-09-16,Tarde,Não,Realizada,16,2. De 8 a 21 dias
+1063,125,5,2025-09-16,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+1064,19,2,2025-09-17,Tarde,Não,Realizada,34,3. Mais de 21 dias
+1065,82,6,2025-09-17,Tarde,Não,Falta,29,3. Mais de 21 dias
+1066,26,5,2025-09-17,Tarde,Sim,Falta,54,3. Mais de 21 dias
+1067,19,1,2025-09-17,Manhã,Sim,Realizada,57,3. Mais de 21 dias
+1068,40,3,2025-09-17,Tarde,Não,Realizada,1,1. Até 7 dias
+1069,87,5,2025-09-17,Manhã,Não,Realizada,18,2. De 8 a 21 dias
+1070,103,1,2025-09-17,Manhã,Não,Realizada,5,1. Até 7 dias
+1071,116,1,2025-09-17,Tarde,Sim,Realizada,1,1. Até 7 dias
+1072,106,6,2025-09-17,Tarde,Não,Realizada,4,1. Até 7 dias
+1073,60,1,2025-09-18,Tarde,Não,Falta,13,2. De 8 a 21 dias
+1074,138,5,2025-09-18,Tarde,Sim,Realizada,5,1. Até 7 dias
+1075,80,5,2025-09-18,Tarde,Sim,Realizada,28,3. Mais de 21 dias
+1076,143,3,2025-09-18,Tarde,Não,Realizada,8,2. De 8 a 21 dias
+1077,160,4,2025-09-18,Tarde,Sim,Realizada,5,1. Até 7 dias
+1078,68,5,2025-09-18,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+1079,150,3,2025-09-19,Tarde,Sim,Falta,38,3. Mais de 21 dias
+1080,16,1,2025-09-19,Manhã,Não,Falta,1,1. Até 7 dias
+1081,121,5,2025-09-19,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+1082,121,4,2025-09-19,Manhã,Não,Realizada,12,2. De 8 a 21 dias
+1083,39,2,2025-09-19,Manhã,Sim,Falta,58,3. Mais de 21 dias
+1084,99,5,2025-09-19,Manhã,Sim,Realizada,7,1. Até 7 dias
+1085,151,1,2025-09-19,Manhã,Não,Realizada,11,2. De 8 a 21 dias
+1086,31,1,2025-09-19,Manhã,Sim,Realizada,5,1. Até 7 dias
+1087,13,1,2025-09-22,Tarde,Não,Realizada,40,3. Mais de 21 dias
+1088,11,3,2025-09-22,Tarde,Não,Falta,16,2. De 8 a 21 dias
+1089,59,2,2025-09-22,Manhã,Sim,Falta,5,1. Até 7 dias
+1090,128,5,2025-09-22,Tarde,Sim,Realizada,2,1. Até 7 dias
+1091,22,2,2025-09-23,Tarde,Não,Realizada,49,3. Mais de 21 dias
+1092,153,1,2025-09-23,Tarde,Sim,Realizada,40,3. Mais de 21 dias
+1093,122,3,2025-09-23,Manhã,Sim,Realizada,19,2. De 8 a 21 dias
+1094,77,5,2025-09-23,Tarde,Sim,Realizada,28,3. Mais de 21 dias
+1095,69,1,2025-09-23,Tarde,Sim,Falta,49,3. Mais de 21 dias
+1096,22,5,2025-09-23,Tarde,Sim,Realizada,1,1. Até 7 dias
+1097,67,2,2025-09-24,Manhã,Não,Realizada,44,3. Mais de 21 dias
+1098,105,1,2025-09-24,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1099,47,2,2025-09-24,Manhã,Não,Realizada,1,1. Até 7 dias
+1100,73,1,2025-09-24,Manhã,Sim,Realizada,20,2. De 8 a 21 dias
+1101,24,4,2025-09-25,Tarde,Sim,Realizada,16,2. De 8 a 21 dias
+1102,43,1,2025-09-25,Tarde,Sim,Cancelada,2,1. Até 7 dias
+1103,153,3,2025-09-25,Tarde,Sim,Realizada,1,1. Até 7 dias
+1104,45,3,2025-09-25,Manhã,Não,Realizada,37,3. Mais de 21 dias
+1105,98,6,2025-09-26,Manhã,Não,Realizada,20,2. De 8 a 21 dias
+1106,20,1,2025-09-26,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+1107,54,3,2025-09-26,Tarde,Não,Falta,52,3. Mais de 21 dias
+1108,13,4,2025-09-29,Tarde,Sim,Realizada,1,1. Até 7 dias
+1109,96,3,2025-09-29,Manhã,Sim,Realizada,2,1. Até 7 dias
+1110,96,5,2025-09-29,Tarde,Não,Realizada,16,2. De 8 a 21 dias
+1111,84,5,2025-09-29,Manhã,Não,Realizada,20,2. De 8 a 21 dias
+1112,17,1,2025-09-29,Manhã,Sim,Realizada,2,1. Até 7 dias
+1113,138,3,2025-09-30,Manhã,Sim,Realizada,3,1. Até 7 dias
+1114,124,3,2025-09-30,Manhã,Não,Realizada,3,1. Até 7 dias
+1115,4,5,2025-09-30,Manhã,Sim,Realizada,7,1. Até 7 dias
+1116,105,4,2025-10-01,Tarde,Não,Realizada,6,1. Até 7 dias
+1117,11,2,2025-10-01,Manhã,Sim,Realizada,6,1. Até 7 dias
+1118,39,5,2025-10-01,Manhã,Sim,Falta,2,1. Até 7 dias
+1119,108,4,2025-10-01,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+1120,68,1,2025-10-01,Manhã,Não,Falta,7,1. Até 7 dias
+1121,62,2,2025-10-01,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+1122,121,2,2025-10-01,Tarde,Sim,Realizada,14,2. De 8 a 21 dias
+1123,34,3,2025-10-01,Tarde,Sim,Realizada,12,2. De 8 a 21 dias
+1124,42,3,2025-10-01,Tarde,Sim,Realizada,16,2. De 8 a 21 dias
+1125,88,2,2025-10-02,Tarde,Não,Falta,1,1. Até 7 dias
+1126,81,3,2025-10-02,Tarde,Sim,Realizada,13,2. De 8 a 21 dias
+1127,38,3,2025-10-02,Manhã,Não,Realizada,59,3. Mais de 21 dias
+1128,49,1,2025-10-02,Tarde,Sim,Falta,12,2. De 8 a 21 dias
+1129,116,5,2025-10-02,Manhã,Sim,Realizada,3,1. Até 7 dias
+1130,85,3,2025-10-02,Manhã,Sim,Realizada,1,1. Até 7 dias
+1131,136,1,2025-10-02,Tarde,Não,Falta,23,3. Mais de 21 dias
+1132,148,2,2025-10-03,Tarde,Não,Realizada,37,3. Mais de 21 dias
+1133,33,2,2025-10-06,Tarde,Sim,Falta,3,1. Até 7 dias
+1134,46,6,2025-10-06,Manhã,Sim,Cancelada,4,1. Até 7 dias
+1135,134,4,2025-10-06,Manhã,Não,Realizada,3,1. Até 7 dias
+1136,68,6,2025-10-06,Manhã,Sim,Realizada,37,3. Mais de 21 dias
+1137,149,3,2025-10-06,Manhã,Não,Cancelada,13,2. De 8 a 21 dias
+1138,78,3,2025-10-06,Tarde,Não,Realizada,6,1. Até 7 dias
+1139,33,5,2025-10-06,Tarde,Sim,Realizada,10,2. De 8 a 21 dias
+1140,109,6,2025-10-06,Manhã,Não,Realizada,6,1. Até 7 dias
+1141,55,2,2025-10-07,Manhã,Sim,Realizada,3,1. Até 7 dias
+1142,92,1,2025-10-07,Manhã,Sim,Realizada,4,1. Até 7 dias
+1143,149,1,2025-10-07,Manhã,Sim,Realizada,1,1. Até 7 dias
+1144,38,1,2025-10-07,Tarde,Sim,Realizada,49,3. Mais de 21 dias
+1145,1,1,2025-10-07,Tarde,Sim,Realizada,5,1. Até 7 dias
+1146,7,5,2025-10-08,Tarde,Sim,Realizada,5,1. Até 7 dias
+1147,153,3,2025-10-08,Tarde,Não,Falta,8,2. De 8 a 21 dias
+1148,38,2,2025-10-08,Tarde,Sim,Realizada,7,1. Até 7 dias
+1149,117,5,2025-10-08,Manhã,Sim,Realizada,6,1. Até 7 dias
+1150,75,5,2025-10-08,Tarde,Sim,Cancelada,9,2. De 8 a 21 dias
+1151,122,3,2025-10-08,Tarde,Sim,Realizada,3,1. Até 7 dias
+1152,117,6,2025-10-10,Manhã,Não,Realizada,5,1. Até 7 dias
+1153,145,6,2025-10-10,Tarde,Não,Falta,7,1. Até 7 dias
+1154,131,3,2025-10-10,Manhã,Sim,Realizada,56,3. Mais de 21 dias
+1155,135,5,2025-10-10,Tarde,Não,Realizada,20,2. De 8 a 21 dias
+1156,29,6,2025-10-10,Tarde,Sim,Realizada,2,1. Até 7 dias
+1157,160,3,2025-10-10,Tarde,Não,Realizada,11,2. De 8 a 21 dias
+1158,127,5,2025-10-10,Tarde,Sim,Realizada,3,1. Até 7 dias
+1159,66,1,2025-10-13,Tarde,Sim,Realizada,45,3. Mais de 21 dias
+1160,141,1,2025-10-13,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1161,38,1,2025-10-13,Tarde,Não,Falta,20,2. De 8 a 21 dias
+1162,84,1,2025-10-13,Manhã,Sim,Realizada,56,3. Mais de 21 dias
+1163,30,4,2025-10-13,Tarde,Sim,Realizada,9,2. De 8 a 21 dias
+1164,151,1,2025-10-13,Manhã,Não,Falta,56,3. Mais de 21 dias
+1165,99,1,2025-10-13,Manhã,Não,Realizada,33,3. Mais de 21 dias
+1166,14,2,2025-10-13,Manhã,Sim,Falta,9,2. De 8 a 21 dias
+1167,6,1,2025-10-14,Manhã,Não,Realizada,51,3. Mais de 21 dias
+1168,87,2,2025-10-14,Manhã,Não,Realizada,19,2. De 8 a 21 dias
+1169,136,2,2025-10-14,Manhã,Sim,Realizada,6,1. Até 7 dias
+1170,15,5,2025-10-14,Tarde,Não,Realizada,42,3. Mais de 21 dias
+1171,57,5,2025-10-14,Manhã,Sim,Realizada,2,1. Até 7 dias
+1172,69,3,2025-10-14,Manhã,Não,Falta,20,2. De 8 a 21 dias
+1173,61,5,2025-10-14,Tarde,Sim,Falta,14,2. De 8 a 21 dias
+1174,61,2,2025-10-15,Tarde,Sim,Realizada,10,2. De 8 a 21 dias
+1175,9,5,2025-10-15,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+1176,119,2,2025-10-15,Tarde,Sim,Realizada,1,1. Até 7 dias
+1177,40,3,2025-10-15,Tarde,Não,Realizada,2,1. Até 7 dias
+1178,46,2,2025-10-15,Tarde,Sim,Realizada,26,3. Mais de 21 dias
+1179,6,2,2025-10-15,Manhã,Sim,Cancelada,5,1. Até 7 dias
+1180,120,1,2025-10-15,Tarde,Sim,Falta,19,2. De 8 a 21 dias
+1181,20,6,2025-10-15,Manhã,Sim,Realizada,23,3. Mais de 21 dias
+1182,96,4,2025-10-15,Tarde,Não,Realizada,41,3. Mais de 21 dias
+1183,42,4,2025-10-16,Manhã,Sim,Realizada,1,1. Até 7 dias
+1184,139,1,2025-10-16,Manhã,Sim,Cancelada,19,2. De 8 a 21 dias
+1185,117,1,2025-10-16,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+1186,21,6,2025-10-16,Manhã,Não,Realizada,7,1. Até 7 dias
+1187,83,3,2025-10-16,Manhã,Sim,Realizada,6,1. Até 7 dias
+1188,146,3,2025-10-16,Manhã,Não,Realizada,5,1. Até 7 dias
+1189,160,5,2025-10-16,Manhã,Sim,Realizada,19,2. De 8 a 21 dias
+1190,142,1,2025-10-16,Manhã,Não,Realizada,1,1. Até 7 dias
+1191,104,2,2025-10-16,Manhã,Não,Realizada,1,1. Até 7 dias
+1192,102,1,2025-10-16,Tarde,Sim,Realizada,21,2. De 8 a 21 dias
+1193,145,2,2025-10-16,Manhã,Sim,Realizada,3,1. Até 7 dias
+1194,93,3,2025-10-16,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+1195,77,5,2025-10-17,Tarde,Sim,Cancelada,4,1. Até 7 dias
+1196,78,2,2025-10-17,Manhã,Sim,Cancelada,36,3. Mais de 21 dias
+1197,122,4,2025-10-17,Manhã,Não,Realizada,7,1. Até 7 dias
+1198,105,4,2025-10-17,Tarde,Não,Realizada,19,2. De 8 a 21 dias
+1199,49,3,2025-10-17,Tarde,Sim,Realizada,3,1. Até 7 dias
+1200,155,4,2025-10-17,Tarde,Não,Falta,15,2. De 8 a 21 dias
+1201,39,4,2025-10-20,Manhã,Sim,Realizada,2,1. Até 7 dias
+1202,73,1,2025-10-20,Manhã,Não,Realizada,5,1. Até 7 dias
+1203,135,2,2025-10-20,Manhã,Não,Realizada,3,1. Até 7 dias
+1204,24,2,2025-10-20,Manhã,Não,Realizada,4,1. Até 7 dias
+1205,123,6,2025-10-20,Tarde,Sim,Realizada,4,1. Até 7 dias
+1206,129,4,2025-10-21,Manhã,Sim,Realizada,20,2. De 8 a 21 dias
+1207,98,6,2025-10-21,Tarde,Sim,Realizada,2,1. Até 7 dias
+1208,52,2,2025-10-21,Manhã,Sim,Realizada,7,1. Até 7 dias
+1209,69,2,2025-10-21,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+1210,130,5,2025-10-21,Manhã,Sim,Realizada,1,1. Até 7 dias
+1211,89,3,2025-10-21,Manhã,Sim,Realizada,10,2. De 8 a 21 dias
+1212,10,3,2025-10-21,Tarde,Sim,Realizada,55,3. Mais de 21 dias
+1213,59,3,2025-10-21,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+1214,149,1,2025-10-22,Tarde,Não,Realizada,38,3. Mais de 21 dias
+1215,117,6,2025-10-22,Tarde,Não,Falta,1,1. Até 7 dias
+1216,149,1,2025-10-22,Manhã,Não,Realizada,53,3. Mais de 21 dias
+1217,92,4,2025-10-23,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+1218,126,3,2025-10-23,Manhã,Sim,Realizada,4,1. Até 7 dias
+1219,78,2,2025-10-23,Tarde,Sim,Realizada,2,1. Até 7 dias
+1220,30,2,2025-10-23,Tarde,Não,Falta,15,2. De 8 a 21 dias
+1221,1,4,2025-10-23,Manhã,Sim,Realizada,7,1. Até 7 dias
+1222,20,5,2025-10-24,Manhã,Sim,Realizada,45,3. Mais de 21 dias
+1223,42,4,2025-10-24,Tarde,Sim,Realizada,10,2. De 8 a 21 dias
+1224,68,2,2025-10-24,Tarde,Não,Realizada,44,3. Mais de 21 dias
+1225,87,3,2025-10-24,Tarde,Não,Realizada,15,2. De 8 a 21 dias
+1226,113,5,2025-10-24,Manhã,Sim,Realizada,4,1. Até 7 dias
+1227,125,3,2025-10-24,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+1228,27,5,2025-10-24,Tarde,Não,Falta,13,2. De 8 a 21 dias
+1229,67,3,2025-10-24,Manhã,Sim,Realizada,36,3. Mais de 21 dias
+1230,101,1,2025-10-24,Tarde,Sim,Realizada,1,1. Até 7 dias
+1231,145,5,2025-10-27,Tarde,Não,Realizada,20,2. De 8 a 21 dias
+1232,110,5,2025-10-27,Manhã,Sim,Realizada,44,3. Mais de 21 dias
+1233,82,5,2025-10-27,Manhã,Sim,Falta,45,3. Mais de 21 dias
+1234,135,1,2025-10-27,Tarde,Sim,Realizada,7,1. Até 7 dias
+1235,153,6,2025-10-27,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+1236,88,1,2025-10-27,Tarde,Sim,Realizada,14,2. De 8 a 21 dias
+1237,46,5,2025-10-27,Manhã,Sim,Cancelada,33,3. Mais de 21 dias
+1238,150,6,2025-10-27,Tarde,Não,Falta,47,3. Mais de 21 dias
+1239,115,1,2025-10-27,Manhã,Não,Realizada,17,2. De 8 a 21 dias
+1240,32,1,2025-10-28,Manhã,Sim,Realizada,20,2. De 8 a 21 dias
+1241,66,3,2025-10-28,Manhã,Não,Falta,9,2. De 8 a 21 dias
+1242,129,6,2025-10-28,Manhã,Não,Realizada,5,1. Até 7 dias
+1243,151,4,2025-10-28,Manhã,Não,Realizada,37,3. Mais de 21 dias
+1244,51,6,2025-10-28,Manhã,Sim,Realizada,2,1. Até 7 dias
+1245,43,1,2025-10-29,Manhã,Sim,Cancelada,8,2. De 8 a 21 dias
+1246,88,3,2025-10-29,Tarde,Sim,Realizada,33,3. Mais de 21 dias
+1247,47,4,2025-10-29,Manhã,Sim,Realizada,10,2. De 8 a 21 dias
+1248,118,4,2025-10-29,Manhã,Sim,Realizada,37,3. Mais de 21 dias
+1249,134,2,2025-10-29,Manhã,Não,Realizada,14,2. De 8 a 21 dias
+1250,54,6,2025-10-29,Manhã,Sim,Realizada,7,1. Até 7 dias
+1251,150,6,2025-10-29,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+1252,18,1,2025-10-30,Tarde,Não,Realizada,43,3. Mais de 21 dias
+1253,57,4,2025-10-30,Manhã,Sim,Realizada,4,1. Até 7 dias
+1254,58,4,2025-10-30,Tarde,Sim,Realizada,16,2. De 8 a 21 dias
+1255,109,3,2025-10-30,Manhã,Sim,Realizada,4,1. Até 7 dias
+1256,86,3,2025-10-30,Manhã,Sim,Falta,47,3. Mais de 21 dias
+1257,31,3,2025-10-30,Manhã,Sim,Realizada,4,1. Até 7 dias
+1258,154,5,2025-10-30,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+1259,49,1,2025-10-31,Tarde,Sim,Falta,60,3. Mais de 21 dias
+1260,137,3,2025-10-31,Manhã,Não,Realizada,43,3. Mais de 21 dias
+1261,61,1,2025-10-31,Manhã,Sim,Realizada,7,1. Até 7 dias
+1262,144,3,2025-10-31,Tarde,Sim,Realizada,58,3. Mais de 21 dias
+1263,124,6,2025-10-31,Manhã,Sim,Falta,3,1. Até 7 dias
+1264,66,1,2025-10-31,Manhã,Sim,Realizada,23,3. Mais de 21 dias
+1265,76,2,2025-10-31,Tarde,Sim,Realizada,26,3. Mais de 21 dias
+1266,15,4,2025-11-03,Manhã,Sim,Falta,15,2. De 8 a 21 dias
+1267,31,2,2025-11-03,Tarde,Sim,Realizada,20,2. De 8 a 21 dias
+1268,109,1,2025-11-04,Manhã,Não,Realizada,6,1. Até 7 dias
+1269,5,3,2025-11-04,Manhã,Sim,Cancelada,13,2. De 8 a 21 dias
+1270,106,3,2025-11-05,Manhã,Não,Falta,54,3. Mais de 21 dias
+1271,84,6,2025-11-05,Manhã,Sim,Realizada,2,1. Até 7 dias
+1272,81,4,2025-11-05,Tarde,Sim,Realizada,7,1. Até 7 dias
+1273,79,3,2025-11-05,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+1274,116,1,2025-11-05,Tarde,Sim,Realizada,1,1. Até 7 dias
+1275,134,3,2025-11-05,Tarde,Sim,Realizada,10,2. De 8 a 21 dias
+1276,56,2,2025-11-05,Manhã,Sim,Realizada,34,3. Mais de 21 dias
+1277,14,4,2025-11-05,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+1278,131,4,2025-11-05,Tarde,Não,Realizada,37,3. Mais de 21 dias
+1279,60,1,2025-11-05,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+1280,122,5,2025-11-06,Manhã,Sim,Realizada,4,1. Até 7 dias
+1281,109,4,2025-11-06,Manhã,Sim,Realizada,37,3. Mais de 21 dias
+1282,52,6,2025-11-06,Tarde,Sim,Realizada,57,3. Mais de 21 dias
+1283,96,1,2025-11-06,Manhã,Sim,Realizada,3,1. Até 7 dias
+1284,13,5,2025-11-06,Manhã,Não,Falta,2,1. Até 7 dias
+1285,61,2,2025-11-07,Manhã,Sim,Falta,4,1. Até 7 dias
+1286,124,2,2025-11-07,Manhã,Não,Realizada,7,1. Até 7 dias
+1287,59,2,2025-11-07,Tarde,Não,Realizada,3,1. Até 7 dias
+1288,126,3,2025-11-07,Tarde,Não,Realizada,12,2. De 8 a 21 dias
+1289,38,3,2025-11-07,Tarde,Não,Falta,38,3. Mais de 21 dias
+1290,137,2,2025-11-07,Tarde,Sim,Realizada,2,1. Até 7 dias
+1291,156,3,2025-11-07,Tarde,Não,Realizada,7,1. Até 7 dias
+1292,107,3,2025-11-10,Tarde,Não,Realizada,21,2. De 8 a 21 dias
+1293,99,5,2025-11-10,Manhã,Sim,Realizada,33,3. Mais de 21 dias
+1294,26,3,2025-11-10,Manhã,Sim,Realizada,2,1. Até 7 dias
+1295,158,1,2025-11-10,Manhã,Não,Realizada,4,1. Até 7 dias
+1296,73,3,2025-11-10,Manhã,Não,Realizada,2,1. Até 7 dias
+1297,28,1,2025-11-10,Tarde,Não,Realizada,6,1. Até 7 dias
+1298,140,4,2025-11-10,Manhã,Não,Falta,6,1. Até 7 dias
+1299,98,2,2025-11-10,Manhã,Sim,Realizada,5,1. Até 7 dias
+1300,54,2,2025-11-11,Manhã,Sim,Falta,42,3. Mais de 21 dias
+1301,64,2,2025-11-11,Manhã,Sim,Realizada,32,3. Mais de 21 dias
+1302,75,1,2025-11-11,Manhã,Não,Realizada,19,2. De 8 a 21 dias
+1303,130,5,2025-11-12,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+1304,121,3,2025-11-12,Tarde,Sim,Realizada,3,1. Até 7 dias
+1305,143,3,2025-11-12,Tarde,Sim,Falta,28,3. Mais de 21 dias
+1306,99,5,2025-11-12,Manhã,Sim,Falta,16,2. De 8 a 21 dias
+1307,44,2,2025-11-12,Manhã,Sim,Realizada,7,1. Até 7 dias
+1308,149,1,2025-11-12,Tarde,Não,Realizada,2,1. Até 7 dias
+1309,54,2,2025-11-12,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+1310,37,5,2025-11-12,Manhã,Não,Cancelada,24,3. Mais de 21 dias
+1311,139,2,2025-11-12,Manhã,Sim,Realizada,21,2. De 8 a 21 dias
+1312,18,5,2025-11-12,Tarde,Sim,Realizada,6,1. Até 7 dias
+1313,38,1,2025-11-13,Manhã,Não,Falta,1,1. Até 7 dias
+1314,98,2,2025-11-13,Tarde,Não,Realizada,4,1. Até 7 dias
+1315,87,6,2025-11-14,Manhã,Sim,Falta,16,2. De 8 a 21 dias
+1316,103,4,2025-11-14,Manhã,Não,Realizada,18,2. De 8 a 21 dias
+1317,77,2,2025-11-14,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+1318,25,5,2025-11-14,Manhã,Não,Realizada,12,2. De 8 a 21 dias
+1319,19,4,2025-11-14,Manhã,Não,Falta,8,2. De 8 a 21 dias
+1320,82,5,2025-11-14,Manhã,Sim,Realizada,18,2. De 8 a 21 dias
+1321,81,6,2025-11-17,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+1322,103,2,2025-11-17,Manhã,Sim,Cancelada,5,1. Até 7 dias
+1323,90,1,2025-11-17,Tarde,Sim,Cancelada,14,2. De 8 a 21 dias
+1324,79,2,2025-11-17,Manhã,Sim,Realizada,16,2. De 8 a 21 dias
+1325,107,2,2025-11-18,Manhã,Sim,Realizada,3,1. Até 7 dias
+1326,81,1,2025-11-18,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+1327,144,2,2025-11-18,Manhã,Sim,Realizada,2,1. Até 7 dias
+1328,20,1,2025-11-18,Tarde,Não,Realizada,18,2. De 8 a 21 dias
+1329,8,6,2025-11-19,Tarde,Não,Realizada,31,3. Mais de 21 dias
+1330,118,1,2025-11-19,Tarde,Não,Realizada,11,2. De 8 a 21 dias
+1331,12,2,2025-11-20,Tarde,Não,Falta,3,1. Até 7 dias
+1332,95,3,2025-11-20,Manhã,Não,Realizada,14,2. De 8 a 21 dias
+1333,135,4,2025-11-20,Manhã,Sim,Realizada,7,1. Até 7 dias
+1334,100,5,2025-11-20,Tarde,Sim,Realizada,4,1. Até 7 dias
+1335,22,1,2025-11-20,Manhã,Não,Realizada,7,1. Até 7 dias
+1336,72,4,2025-11-21,Tarde,Sim,Falta,17,2. De 8 a 21 dias
+1337,64,1,2025-11-21,Manhã,Sim,Realizada,23,3. Mais de 21 dias
+1338,82,2,2025-11-21,Manhã,Não,Realizada,2,1. Até 7 dias
+1339,135,1,2025-11-21,Manhã,Sim,Realizada,54,3. Mais de 21 dias
+1340,113,3,2025-11-21,Tarde,Não,Realizada,14,2. De 8 a 21 dias
+1341,91,3,2025-11-21,Tarde,Não,Realizada,60,3. Mais de 21 dias
+1342,10,4,2025-11-24,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+1343,55,4,2025-11-24,Tarde,Não,Realizada,16,2. De 8 a 21 dias
+1344,93,5,2025-11-24,Manhã,Não,Realizada,4,1. Até 7 dias
+1345,48,5,2025-11-24,Tarde,Sim,Falta,36,3. Mais de 21 dias
+1346,9,1,2025-11-24,Manhã,Não,Realizada,16,2. De 8 a 21 dias
+1347,8,5,2025-11-25,Manhã,Sim,Realizada,12,2. De 8 a 21 dias
+1348,114,2,2025-11-25,Manhã,Sim,Realizada,17,2. De 8 a 21 dias
+1349,37,2,2025-11-25,Manhã,Não,Realizada,10,2. De 8 a 21 dias
+1350,27,3,2025-11-26,Manhã,Não,Realizada,18,2. De 8 a 21 dias
+1351,140,3,2025-11-26,Manhã,Sim,Falta,40,3. Mais de 21 dias
+1352,131,5,2025-11-26,Manhã,Sim,Realizada,11,2. De 8 a 21 dias
+1353,78,4,2025-11-26,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+1354,8,3,2025-11-26,Tarde,Não,Realizada,10,2. De 8 a 21 dias
+1355,3,3,2025-11-26,Manhã,Sim,Realizada,19,2. De 8 a 21 dias
+1356,41,2,2025-11-27,Manhã,Não,Cancelada,31,3. Mais de 21 dias
+1357,159,3,2025-11-27,Tarde,Não,Falta,53,3. Mais de 21 dias
+1358,108,5,2025-11-27,Manhã,Não,Falta,13,2. De 8 a 21 dias
+1359,33,2,2025-11-27,Tarde,Não,Realizada,15,2. De 8 a 21 dias
+1360,51,6,2025-11-27,Tarde,Sim,Realizada,5,1. Até 7 dias
+1361,94,3,2025-11-28,Tarde,Sim,Realizada,4,1. Até 7 dias
+1362,117,3,2025-11-28,Manhã,Sim,Realizada,9,2. De 8 a 21 dias
+1363,98,3,2025-11-28,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+1364,106,3,2025-11-28,Tarde,Não,Falta,40,3. Mais de 21 dias
+1365,120,3,2025-11-28,Tarde,Sim,Realizada,18,2. De 8 a 21 dias
+1366,50,1,2025-11-28,Tarde,Sim,Cancelada,29,3. Mais de 21 dias
+1367,80,3,2025-11-28,Manhã,Sim,Realizada,2,1. Até 7 dias
+1368,92,5,2025-12-01,Tarde,Não,Falta,10,2. De 8 a 21 dias
+1369,8,1,2025-12-01,Manhã,Não,Falta,47,3. Mais de 21 dias
+1370,106,2,2025-12-01,Manhã,Não,Realizada,19,2. De 8 a 21 dias
+1371,103,5,2025-12-01,Tarde,Não,Falta,39,3. Mais de 21 dias
+1372,108,2,2025-12-01,Tarde,Não,Realizada,16,2. De 8 a 21 dias
+1373,25,6,2025-12-01,Tarde,Não,Realizada,20,2. De 8 a 21 dias
+1374,30,3,2025-12-01,Tarde,Sim,Realizada,2,1. Até 7 dias
+1375,58,4,2025-12-01,Manhã,Não,Realizada,55,3. Mais de 21 dias
+1376,114,3,2025-12-02,Manhã,Sim,Realizada,6,1. Até 7 dias
+1377,145,3,2025-12-02,Tarde,Sim,Realizada,2,1. Até 7 dias
+1378,150,6,2025-12-02,Tarde,Sim,Realizada,4,1. Até 7 dias
+1379,57,2,2025-12-02,Manhã,Sim,Realizada,5,1. Até 7 dias
+1380,81,1,2025-12-02,Manhã,Sim,Realizada,6,1. Até 7 dias
+1381,45,1,2025-12-02,Tarde,Sim,Realizada,3,1. Até 7 dias
+1382,58,4,2025-12-02,Tarde,Sim,Realizada,2,1. Até 7 dias
+1383,7,1,2025-12-03,Manhã,Sim,Realizada,37,3. Mais de 21 dias
+1384,79,5,2025-12-03,Manhã,Sim,Realizada,22,3. Mais de 21 dias
+1385,112,6,2025-12-03,Manhã,Não,Realizada,14,2. De 8 a 21 dias
+1386,72,1,2025-12-03,Tarde,Sim,Cancelada,11,2. De 8 a 21 dias
+1387,55,4,2025-12-03,Tarde,Sim,Realizada,4,1. Até 7 dias
+1388,76,1,2025-12-03,Manhã,Sim,Cancelada,58,3. Mais de 21 dias
+1389,98,4,2025-12-03,Manhã,Sim,Realizada,55,3. Mais de 21 dias
+1390,71,2,2025-12-04,Manhã,Sim,Realizada,1,1. Até 7 dias
+1391,17,2,2025-12-04,Manhã,Sim,Realizada,19,2. De 8 a 21 dias
+1392,27,3,2025-12-04,Tarde,Sim,Falta,38,3. Mais de 21 dias
+1393,144,3,2025-12-04,Manhã,Não,Realizada,16,2. De 8 a 21 dias
+1394,77,6,2025-12-04,Tarde,Não,Realizada,1,1. Até 7 dias
+1395,57,1,2025-12-04,Manhã,Não,Falta,49,3. Mais de 21 dias
+1396,73,6,2025-12-04,Tarde,Sim,Realizada,3,1. Até 7 dias
+1397,8,1,2025-12-05,Tarde,Sim,Realizada,19,2. De 8 a 21 dias
+1398,143,2,2025-12-05,Tarde,Não,Realizada,9,2. De 8 a 21 dias
+1399,72,1,2025-12-05,Manhã,Sim,Realizada,17,2. De 8 a 21 dias
+1400,137,2,2025-12-08,Tarde,Não,Cancelada,7,1. Até 7 dias
+1401,62,2,2025-12-08,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1402,91,3,2025-12-08,Manhã,Sim,Realizada,5,1. Até 7 dias
+1403,85,2,2025-12-08,Manhã,Sim,Realizada,14,2. De 8 a 21 dias
+1404,122,1,2025-12-09,Manhã,Sim,Realizada,52,3. Mais de 21 dias
+1405,81,3,2025-12-09,Tarde,Sim,Realizada,7,1. Até 7 dias
+1406,144,1,2025-12-09,Tarde,Sim,Realizada,43,3. Mais de 21 dias
+1407,26,6,2025-12-09,Tarde,Não,Realizada,7,1. Até 7 dias
+1408,19,1,2025-12-10,Manhã,Não,Realizada,4,1. Até 7 dias
+1409,146,4,2025-12-10,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+1410,154,3,2025-12-10,Manhã,Sim,Realizada,5,1. Até 7 dias
+1411,145,4,2025-12-10,Manhã,Não,Falta,50,3. Mais de 21 dias
+1412,121,2,2025-12-10,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1413,99,3,2025-12-11,Manhã,Não,Realizada,11,2. De 8 a 21 dias
+1414,19,6,2025-12-11,Manhã,Sim,Realizada,19,2. De 8 a 21 dias
+1415,1,3,2025-12-11,Tarde,Não,Realizada,39,3. Mais de 21 dias
+1416,138,4,2025-12-11,Manhã,Sim,Realizada,52,3. Mais de 21 dias
+1417,18,6,2025-12-12,Tarde,Não,Realizada,4,1. Até 7 dias
+1418,38,2,2025-12-12,Tarde,Não,Realizada,41,3. Mais de 21 dias
+1419,52,3,2025-12-15,Manhã,Sim,Falta,24,3. Mais de 21 dias
+1420,3,3,2025-12-15,Tarde,Não,Realizada,4,1. Até 7 dias
+1421,103,5,2025-12-15,Tarde,Sim,Realizada,3,1. Até 7 dias
+1422,124,2,2025-12-15,Tarde,Sim,Cancelada,19,2. De 8 a 21 dias
+1423,44,5,2025-12-15,Manhã,Sim,Cancelada,1,1. Até 7 dias
+1424,69,3,2025-12-15,Manhã,Sim,Cancelada,33,3. Mais de 21 dias
+1425,71,3,2025-12-15,Manhã,Não,Falta,3,1. Até 7 dias
+1426,155,3,2025-12-15,Tarde,Sim,Cancelada,20,2. De 8 a 21 dias
+1427,111,6,2025-12-15,Manhã,Sim,Realizada,5,1. Até 7 dias
+1428,96,4,2025-12-15,Tarde,Sim,Realizada,41,3. Mais de 21 dias
+1429,44,6,2025-12-16,Manhã,Não,Realizada,9,2. De 8 a 21 dias
+1430,88,3,2025-12-16,Tarde,Não,Realizada,7,1. Até 7 dias
+1431,119,6,2025-12-16,Manhã,Sim,Falta,7,1. Até 7 dias
+1432,117,1,2025-12-16,Manhã,Não,Cancelada,20,2. De 8 a 21 dias
+1433,92,6,2025-12-17,Manhã,Não,Falta,14,2. De 8 a 21 dias
+1434,1,4,2025-12-17,Tarde,Não,Realizada,3,1. Até 7 dias
+1435,130,4,2025-12-17,Tarde,Sim,Realizada,4,1. Até 7 dias
+1436,125,5,2025-12-17,Tarde,Sim,Realizada,4,1. Até 7 dias
+1437,142,6,2025-12-17,Manhã,Sim,Realizada,49,3. Mais de 21 dias
+1438,9,4,2025-12-17,Manhã,Sim,Realizada,7,1. Até 7 dias
+1439,46,2,2025-12-17,Manhã,Sim,Falta,3,1. Até 7 dias
+1440,12,2,2025-12-17,Manhã,Sim,Realizada,50,3. Mais de 21 dias
+1441,40,3,2025-12-17,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1442,7,4,2025-12-17,Tarde,Sim,Realizada,10,2. De 8 a 21 dias
+1443,155,2,2025-12-17,Tarde,Sim,Realizada,1,1. Até 7 dias
+1444,79,5,2025-12-17,Manhã,Sim,Falta,53,3. Mais de 21 dias
+1445,119,1,2025-12-18,Manhã,Não,Realizada,15,2. De 8 a 21 dias
+1446,63,6,2025-12-18,Manhã,Sim,Realizada,6,1. Até 7 dias
+1447,114,5,2025-12-18,Manhã,Não,Realizada,5,1. Até 7 dias
+1448,32,4,2025-12-18,Tarde,Não,Falta,1,1. Até 7 dias
+1449,133,2,2025-12-18,Manhã,Não,Realizada,37,3. Mais de 21 dias
+1450,107,3,2025-12-18,Manhã,Sim,Realizada,8,2. De 8 a 21 dias
+1451,122,2,2025-12-18,Manhã,Não,Realizada,39,3. Mais de 21 dias
+1452,153,1,2025-12-18,Manhã,Sim,Realizada,2,1. Até 7 dias
+1453,36,4,2025-12-19,Tarde,Sim,Realizada,14,2. De 8 a 21 dias
+1454,158,1,2025-12-19,Manhã,Sim,Realizada,3,1. Até 7 dias
+1455,54,1,2025-12-19,Tarde,Não,Cancelada,6,1. Até 7 dias
+1456,148,3,2025-12-19,Tarde,Não,Cancelada,2,1. Até 7 dias
+1457,110,1,2025-12-19,Manhã,Não,Realizada,19,2. De 8 a 21 dias
+1458,78,3,2025-12-19,Tarde,Não,Realizada,3,1. Até 7 dias
+1459,19,4,2025-12-22,Manhã,Sim,Realizada,42,3. Mais de 21 dias
+1460,24,5,2025-12-22,Tarde,Sim,Cancelada,10,2. De 8 a 21 dias
+1461,149,3,2025-12-22,Tarde,Não,Falta,51,3. Mais de 21 dias
+1462,112,2,2025-12-22,Tarde,Não,Realizada,5,1. Até 7 dias
+1463,45,1,2025-12-22,Tarde,Sim,Realizada,2,1. Até 7 dias
+1464,46,1,2025-12-22,Manhã,Não,Realizada,7,1. Até 7 dias
+1465,65,3,2025-12-22,Manhã,Sim,Realizada,6,1. Até 7 dias
+1466,2,5,2025-12-23,Manhã,Sim,Realizada,6,1. Até 7 dias
+1467,26,3,2025-12-23,Manhã,Sim,Realizada,6,1. Até 7 dias
+1468,98,4,2025-12-23,Tarde,Sim,Realizada,5,1. Até 7 dias
+1469,140,5,2025-12-23,Manhã,Sim,Realizada,3,1. Até 7 dias
+1470,117,2,2025-12-23,Tarde,Sim,Realizada,20,2. De 8 a 21 dias
+1471,68,3,2025-12-23,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1472,152,1,2025-12-23,Tarde,Sim,Realizada,4,1. Até 7 dias
+1473,14,4,2025-12-23,Tarde,Sim,Realizada,37,3. Mais de 21 dias
+1474,8,3,2025-12-23,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1475,137,6,2025-12-24,Tarde,Não,Realizada,5,1. Até 7 dias
+1476,107,4,2025-12-24,Tarde,Sim,Realizada,26,3. Mais de 21 dias
+1477,124,2,2025-12-24,Manhã,Sim,Realizada,31,3. Mais de 21 dias
+1478,127,1,2025-12-24,Manhã,Não,Realizada,13,2. De 8 a 21 dias
+1479,93,5,2025-12-24,Tarde,Não,Cancelada,7,1. Até 7 dias
+1480,54,4,2025-12-25,Tarde,Sim,Realizada,50,3. Mais de 21 dias
+1481,54,6,2025-12-25,Tarde,Não,Realizada,4,1. Até 7 dias
+1482,127,1,2025-12-25,Tarde,Sim,Realizada,15,2. De 8 a 21 dias
+1483,32,1,2025-12-25,Tarde,Sim,Realizada,53,3. Mais de 21 dias
+1484,114,4,2025-12-26,Manhã,Não,Falta,16,2. De 8 a 21 dias
+1485,135,6,2025-12-26,Tarde,Sim,Realizada,24,3. Mais de 21 dias
+1486,26,6,2025-12-26,Manhã,Sim,Realizada,24,3. Mais de 21 dias
+1487,153,4,2025-12-26,Tarde,Sim,Realizada,16,2. De 8 a 21 dias
+1488,8,6,2025-12-26,Tarde,Sim,Realizada,48,3. Mais de 21 dias
+1489,25,3,2025-12-29,Manhã,Sim,Realizada,13,2. De 8 a 21 dias
+1490,19,1,2025-12-29,Manhã,Não,Falta,50,3. Mais de 21 dias
+1491,70,4,2025-12-29,Manhã,Sim,Realizada,2,1. Até 7 dias
+1492,101,6,2025-12-29,Manhã,Sim,Falta,21,2. De 8 a 21 dias
+1493,118,2,2025-12-29,Tarde,Não,Realizada,59,3. Mais de 21 dias
+1494,30,4,2025-12-29,Tarde,Sim,Realizada,3,1. Até 7 dias
+1495,108,1,2025-12-29,Manhã,Sim,Realizada,4,1. Até 7 dias
+1496,125,5,2025-12-29,Tarde,Não,Falta,2,1. Até 7 dias
+1497,31,5,2025-12-29,Tarde,Sim,Realizada,17,2. De 8 a 21 dias
+1498,58,1,2025-12-29,Tarde,Sim,Realizada,5,1. Até 7 dias
+1499,75,4,2025-12-30,Manhã,Não,Realizada,28,3. Mais de 21 dias
+1500,132,3,2025-12-30,Manhã,Sim,Realizada,29,3. Mais de 21 dias
